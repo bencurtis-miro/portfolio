@@ -172,7 +172,7 @@ const PROJECTS = [
     id: "print-supplier-transition",
     status: "complete", // "complete" or "in-progress" – shown with a status circle on the card
     title: "Print Supplier Transition",
-    period: "Jul – Nov 2026",
+    period: "Aug – Nov 2026",
     role: "Client-Side Transition Lead",
     summary:
       "As part of a business-wide drive for supplier savings, OutsideClinic moved to a new print supplier for our acquisition mailings. I was part of the conversations to choose the supplier and helped prepare key documents and payment plans. Once they were chosen, I led the transition client-side – documenting the process and transition plan with their team, and setting up secure SFTP data transfer, data proofing and mapping – through to the first mailing with the new supplier in November 2026.",
