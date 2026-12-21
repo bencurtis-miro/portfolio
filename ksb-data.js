@@ -116,10 +116,9 @@ const KSBS = [
     { project: "website-revamp", date: "Apr – Nov 2026", text: "As project owner for our new website, I ran the agency pitches, agreed the roadmap and sitemap at the discovery day (tracked in Trello), held regular check-ins and reviews with the agency, and led the project through to launch on 11 November 2026 – then reported on the new site's performance to our agency partners." },
     {
       project: "print-supplier-transition",
-      date: "Jul – Nov 2026",
-      text: "I was part of the conversations to choose a new print supplier, then led the transition client-side – from our first meeting and the secure SFTP set-up in July 2026, through the implementation plan, to the first mailing with them in November 2026.",
+      date: "Aug – Nov 2026",
+      text: "I was part of the conversations to choose a new print supplier, then led the transition client-side – from the implementation plan and account set-up in August 2026 through to the first mailing with them in November 2026.",
       images: [
-        { src: "evidence/s6-print-sftp-email-jul.jpg", caption: "Print supplier setting out the secure SFTP set-up after our first meeting (names and supplier redacted)" },
         { src: "evidence/s6-print-sftp-email-aug.jpg", caption: "Implementation plan and SFTP account questions from the print supplier (names and supplier redacted)" },
       ],
     },
@@ -134,10 +133,9 @@ const KSBS = [
   { code: "S8", category: "skill", title: "Apply e-commerce strategy", description: "Manage interfaces and the supply network of the organisation and customer by applying the appropriate E-commerce strategies and models available and whenever appropriate taking global engagements into account.", status: "complete", evidence: [
     {
       project: "print-supplier-transition",
-      date: "Jul – Nov 2026",
+      date: "Aug – Nov 2026",
       text: "When OutsideClinic changed print supplier as part of a business-wide drive for savings, I was part of the selection conversations, then led the client-side transition – aligning the SFTP data transfer, data proofing and mapping so the new supply chain worked from the first mailing in November 2026.",
       images: [
-        { src: "evidence/s6-print-sftp-email-jul.jpg", caption: "Print supplier setting out the secure SFTP set-up after our first meeting (names and supplier redacted)" },
       ],
     },
     {
@@ -326,7 +324,7 @@ const KSBS = [
     { source: "Paid Social agency onboarding, OutsideClinic", date: "Feb 2026", text: "I onboarded our Paid Social agency, briefing them on OutsideClinic and agreeing how we'd work together." },
   ] },
   { code: "K10", category: "knowledge", title: "Stakeholder & commercial awareness", description: "Stakeholder and customer requirements, commercial awareness and business improvement processes that are relevant to campaign management.", status: "in-progress", evidence: [
-    { project: "print-supplier-transition", date: "Jul – Nov 2026", text: "Our print supplier change was driven by a business-wide push for savings. I took part in the conversations with candidate suppliers and helped prepare the key documents and payment plans, so the final choice met our commercial needs." },
+    { project: "print-supplier-transition", date: "Aug – Nov 2026", text: "Our print supplier change was driven by a business-wide push for savings. I took part in the conversations with candidate suppliers and helped prepare the key documents and payment plans, so the final choice met our commercial needs." },
     { source: "Audiology commercial journey project, OutsideClinic", date: "May – Jun 2026", text: "On the Audiology commercial journey project, I used Lean and Kaizen process improvement principles with our Process Improvement Officer to plan the work and workflows, then reviewed each person's progress at a follow-up two weeks later." },
     { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "Implementing HubSpot meant balancing the requirements of employees, SLT and suppliers, keeping each group informed throughout so the new CRM met the business's needs and was adopted smoothly through staff training." },
     { project: "website-revamp", date: "Apr – Nov 2026", text: "On the website rebuild, I aligned internal stakeholders and secured approvals, balancing their requirements with the delivery timeline." },
@@ -422,7 +420,7 @@ const KSBS = [
     { project: "brand-refresh", date: "Aug 2025 – Nov 2026", text: "On the brand refresh, I managed sign-off on assets and copy, flagged and requested changes where needed, and held the line on deadlines once designs were locked." },
     {
       project: "print-supplier-transition",
-      date: "Jul – Nov 2026",
+      date: "Aug – Nov 2026",
       text: "Leading the client side of our print supplier transition, I documented the process and transition plan with the new supplier and set up data proofing and mapping, so every mailing met our standards from the first run in November 2026.",
       images: [
         { src: "evidence/s6-print-sftp-email-aug.jpg", caption: "Implementation plan and SFTP account questions from the print supplier (names and supplier redacted)" },
@@ -440,10 +438,9 @@ const KSBS = [
     },
     {
       project: "print-supplier-transition",
-      date: "Jul – Nov 2026",
+      date: "Aug – Nov 2026",
       text: "Leading the client side of our move to a new print supplier, I set up secure SFTP transfer of the customer data used in our mailings, with data proofing and mapping to protect its accuracy.",
       images: [
-        { src: "evidence/s6-print-sftp-email-jul.jpg", caption: "Print supplier setting out the secure SFTP set-up after our first meeting (names and supplier redacted)" },
         { src: "evidence/s6-print-sftp-email-aug.jpg", caption: "Implementation plan and SFTP account questions from the print supplier (names and supplier redacted)" },
       ],
     },
