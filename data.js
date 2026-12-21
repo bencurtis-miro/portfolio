@@ -130,7 +130,7 @@ const PROJECTS = [
     period: "Aug 2025 – Nov 2026",
     role: "Client-Side Lead",
     summary:
-      "Took part in the agency pitches to reposition OutsideClinic's brand – its image, story and design – then became the main point of contact with the chosen agency, StudioCertain, identifying areas for improvement in light of the market and customer preferences. Managed sign-off across internal stakeholders on assets and copy, held the line on deadlines, and launched the new brand alongside our new website on 11 November 2026.",
+      "Took part in the agency pitches to reposition OutsideClinic's brand – its image, story and design – then became the main point of contact with the chosen creative agency, identifying areas for improvement in light of the market and customer preferences. Managed sign-off across internal stakeholders on assets and copy, held the line on deadlines, and launched the new brand alongside our new website on 11 November 2026.",
     tags: ["Brand Identity", "Agency Management", "Stakeholder Alignment"],
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
@@ -145,7 +145,7 @@ const PROJECTS = [
     period: "Nov 2025 – Feb 2026",
     role: "Project Lead",
     summary:
-      "Our webform sat between a booking form and an enquiry form, so the journey wasn't clearly defined – causing funnel leakage and customer drop-outs. Led its redesign and relaunch with our developers at BuiltByBuffalo and our internal IT team, streamlining the form to one clear purpose and removing friction, using market-relevant insight and data to shape the new design before it went live.",
+      "Our webform sat between a booking form and an enquiry form, so the journey wasn't clearly defined – causing funnel leakage and customer drop-outs. Led its redesign and relaunch with our web development agency and our internal IT team, streamlining the form to one clear purpose and removing friction, using market-relevant insight and data to shape the new design before it went live.",
     tags: ["UX & Conversion", "Landing Pages", "Agency Management"],
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
@@ -172,10 +172,10 @@ const PROJECTS = [
     id: "print-supplier-transition",
     status: "complete", // "complete" or "in-progress" – shown with a status circle on the card
     title: "Print Supplier Transition",
-    period: "Sep 2026",
-    role: "Project Lead",
+    period: "Sep – Nov 2026",
+    role: "Client-Side Transition Lead",
     summary:
-      "As part of a business-wide drive for supplier savings, led the move to a new print supplier for our acquisition mailings – heading meetings and rounds of negotiation, creating key documents and payment plans, and helping select MBA as our new partner. Then ran the transition project with MBA's team: documenting the process and transition plan and setting up secure SFTP data transfer, data proofing and mapping.",
+      "As part of a business-wide drive for supplier savings, OutsideClinic moved to a new print supplier for our acquisition mailings. I was part of the conversations to choose the supplier and helped prepare key documents and payment plans. Once they were chosen, I led the transition client-side – documenting the process and transition plan with their team, and setting up secure SFTP data transfer, data proofing and mapping – through to the first mailing with the new supplier in November 2026.",
     tags: ["Supplier Negotiation", "Direct Mail", "Data Security"],
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
