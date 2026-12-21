@@ -49,6 +49,7 @@ const KSBS = [
         { src: "evidence/s1-customer-journey-map.jpg", caption: "Customer journey map built in FigJam: stages, channels, purpose and decision logic" },
       ],
     },
+    { source: "Audiology commercial journey project, OutsideClinic", date: "May – Jun 2026", text: "On the Audiology commercial journey project, I worked with our Process Improvement Officer to apply Lean and Kaizen principles to the project plan and workflows, then delivered my own actions: email templates for the Audio Sales team and automated journeys triggered when customers miss our calls." },
     {
       source: "University of Portsmouth – UX Design module",
       date: "Apr 2026",
@@ -57,6 +58,7 @@ const KSBS = [
         { src: "evidence/ux-honeycomb-analysis.jpg", caption: "Report extract: applying Morville's UX Honeycomb framework" },
       ],
     },
+    { source: "Stakeholder mapping, OutsideClinic", date: "Oct 2024", text: "I researched OutsideClinic's key stakeholders and how each one is currently satisfied, then used Mitchell's stakeholder salience model – power, legitimacy and urgency – to judge how much attention each group needs." },
   ] },
   { code: "S2", category: "skill", title: "Apply the 4 Ps", description: "Apply the 4 marketing principles (product, price, place, promotion) and considerations of the business / marketing campaign.", status: "in-progress", evidence: [
     {
@@ -79,18 +81,20 @@ const KSBS = [
         { src: "evidence/shop-visibility.jpg", caption: "Slide: plan to improve the shop's visibility" },
       ],
     },
+    { source: "Frame range launch, OutsideClinic", date: "Jul – Aug 2025", text: "When OutsideClinic refreshed its whole range of frames and lenses, I helped take the new range to market. Product: the refreshed range itself, featured across our retention journey. Place: new pages on our website ahead of the 18 August 2025 launch. Promotion: a scheduled email series in the build-up, updated social content and PR outreach to local editorials." },
+    { source: "Frimley store promotion, OutsideClinic", date: "Jun 2025", text: "To grow footfall at our Frimley audiology store, our team defined the store's target customer and built a MOSAIC profile of them, which we used to plan a door-drop campaign around the store's location." },
   ] },
   { code: "S3", category: "skill", title: "Write for audience & channel", description: "Write and create content for the different audiences, online channels and create clear “Call to Actions” and user journeys.", status: "in-progress", evidence: [
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "As part of the HubSpot implementation, I built automated customer journeys across email, SMS and print, writing content for each audience and stage, and giving every touchpoint a clear call to action so customers knew their next step." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I write segmented, A/B-tested email campaigns for acquisition and retention audiences through DotDigital and MBA Pulse (and previously HubSpot), tailoring the message and call to action to where each customer is in their journey." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I build landing pages in Unbounce and Craft CMS with clear calls to action, using structured testing to improve the journey from ad click to enquiry." },
-    { project: "webform-relaunch", date: "Dec 2025 – Feb 2026", text: "On the webform relaunch, I helped redesign the enquiry journey from the ground up to give customers a clearer route to get in touch, informed by insight and data." },
+    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "As part of the HubSpot implementation, I built automated customer journeys across email, SMS and print, writing content for each audience and stage, and giving every touchpoint a clear call to action so customers knew their next step." },
+    { source: "Careers website relaunch, OutsideClinic", date: "Feb 2026", text: "Our careers website had fallen out of date after changes to our tone of voice, colours and staff, so I revamped it and set the new platform live – rewriting the content, updating our staff case studies and making the calls to action clear: apply for a job, or call to enquire." },
+    { source: "Seasonal email campaign, OutsideClinic", date: "Nov 2026", text: "With December acquisition spend reduced for seasonality, I wrote and built six retargeting emails, each with follow-ups and its own journey, offering previous customers a reason to book – with copy and calls to action designed to deliver bookings on time." },
+    { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "Our webform sat somewhere between a booking form and an enquiry form, so customers weren't clear on the next step and dropped out. I led its redesign with our developers at BuiltByBuffalo, giving it one clear purpose and call to action and removing friction from the journey." },
   ] },
   { code: "S4", category: "skill", title: "Apply content marketing", description: "Demonstrate how to promote and apply content marketing effectively through the appropriate media channels, relationship management systems and communication platforms to ensure brand and cultural awareness are maintained throughout marketing strategies.", status: "in-progress", evidence: [
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I manage OutsideClinic's social presence across Facebook, Instagram, LinkedIn, TikTok and YouTube, using content on each platform to build brand awareness." },
     { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I use photography taken by our field staff to tell patients' stories on social media – emotion-led content that shows the value of the service rather than claiming it." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I run a keyword-led content strategy for organic search, which has delivered sustained month-on-month and year-on-year organic growth." },
-    { project: "brand-refresh", date: "Mar 2026 – Oct 2026", text: "During the brand refresh, I managed sign-off on new assets and copy so that content across our channels reflects the new brand identity." },
+    { source: "Halloween social campaign, OutsideClinic", date: "Oct 2025", text: "For Halloween, the marketing team ran a best-dressed competition across head office. Knowing personal, human content performs best on social, we turned the photos and a lab-team video into posts – our best-performing campaign of the year for impressions and interactions on LinkedIn and Instagram." },
+    { source: "Social media, OutsideClinic", date: "Jun 2025", text: "When I took on our social media, I built a content calendar in ClickUp and created posts in Adobe Express, planning content for each platform around our brand and the messages we wanted to test." },
+    { project: "brand-refresh", date: "Aug 2025 – Nov 2026", text: "During the brand refresh, I managed sign-off on new assets and copy so that content across our channels reflects the new brand identity." },
   ] },
   { code: "S5", category: "skill", title: "Select research methods", description: "Select a variety of appropriate research methodologies, platforms and technologies to synthesise information and apply to the organisation's digital marketing strategies, drivers and customer behaviours.", status: "in-progress", evidence: [
     {
@@ -101,23 +105,24 @@ const KSBS = [
         { src: "evidence/k1-competitor-research.jpg", caption: "Competitor research board: landscape, comparison matrix, messaging, SWOT and PESTLE" },
       ],
     },
-    { source: "Online shop strategy project, OutsideClinic", date: "Apr – May 2025", text: "On the online shop project, I drew on market and competitor analysis, website UX reviews and Google Analytics data to inform recommendations for the shop's future." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I use GA4, Power BI, SEMrush, Google Search Console and Infinity to research and analyse performance across channels, choosing the right tool for each question and pulling the findings together for reporting." },
-    { project: "webform-relaunch", date: "Dec 2025 – Feb 2026", text: "For the webform relaunch, I gathered market-relevant insight and data to understand what the form needed to do before the redesign began." },
+    { source: "Field research, OutsideClinic", date: "Apr 2026", text: "To understand our customers first-hand, I spent a day in field appointments with one of our optometrists, observing who our customers are, their interests and their home surroundings." },
+    { source: "Frimley store promotion, OutsideClinic", date: "Jun 2025", text: "For our Frimley store promotion, we used MOSAIC geodemographic profiling to define the store's target audience and build the targeting for a door-drop campaign." },
+    { source: "University of Portsmouth – Digital Marketing Research Methods", date: "Jul 2026", text: "For my Digital Marketing Research Methods assignment, I gained ethics approval, designed and ran a survey on the appetite for domiciliary eye testing among older people, then analysed the results." },
   ] },
   { code: "S6", category: "skill", title: "Manage & report on projects", description: "Manage, plan, specify, lead and report on digital marketing projects.", status: "in-progress", evidence: [
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "I project-managed the end-to-end HubSpot CRM implementation at OutsideClinic: planning the build of live assets, customer journeys and sales pipelines, reporting progress to stakeholders from employee level through to SLT and suppliers, and delivering on time with staff training built in for a smooth handover." },
-    { project: "website-revamp", date: "2026 – Nov 2026", text: "I led OutsideClinic's website rebuild with a partner design agency – setting and enforcing the delivery timeline and securing stakeholder approvals to keep the project on track through to launch." },
-    { project: "webform-relaunch", date: "Dec 2025 – Feb 2026", text: "I led the webform relaunch, coordinating an external agency and our internal IT team through the redesign, build and live launch." },
-    { project: "brand-refresh", date: "Mar 2026 – Oct 2026", text: "I co-led the client side of OutsideClinic's brand refresh, managing sign-off across internal stakeholders and holding deadlines through to launch." },
+    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "I project-managed the end-to-end HubSpot CRM implementation at OutsideClinic: planning the build of live assets, customer journeys and sales pipelines, reporting progress to stakeholders from employee level through to SLT and suppliers, and delivering on time with staff training built in for a smooth handover." },
+    { project: "website-revamp", date: "Apr – Nov 2026", text: "As project owner for our new website, I ran the agency pitches, agreed the roadmap and sitemap at the discovery day (tracked in Trello), held regular check-ins and reviews with the agency, and led the project through to launch on 11 November 2026 – then reported on the new site's performance to our agency partners." },
+    { project: "print-supplier-transition", date: "Sep 2026", text: "I led our move to a new print supplier – heading the meetings and negotiations, creating key documents and payment plans, and then running the transition project with MBA's team, documenting each step of the process." },
+    { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "I led the webform relaunch, coordinating an external agency and our internal IT team through the redesign, build and live launch." },
   ] },
   { code: "S7", category: "skill", title: "Optimise channels & content", description: "Manage and optimise key channels and content within a digital marketing plan.", status: "in-progress", evidence: [
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I manage Google Ads and Microsoft Ads campaigns, optimising targeting, spend and bidding to reduce cost per acquisition and maximise return on investment." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I manage technical SEO and keyword-led content, which has delivered sustained month-on-month and year-on-year organic growth." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I build and optimise landing pages in Unbounce and Craft CMS through structured testing and UX improvements." },
-    { project: "webform-relaunch", date: "Dec 2025 – Feb 2026", text: "I led the redesign and relaunch of the company webform, a key conversion point on the website, using insight and data to shape the new design before rebuilding it with an external agency and internal IT and putting it live." },
+    { project: "rebook-journey", date: "May 2025", text: "With our Process Improvement Manager, I designed and launched an automated rebook journey in Intilery for optics customers. Within a few months, rebooks were up 50% month-on-month." },
+    { source: "Careers website SEO, OutsideClinic", date: "Nov 2024", text: "After a lecture on SEO, I audited our Careers sub-domain, rewrote its meta titles and descriptions and logged every change – raising its SEO optimisation score from around 75% to 90%." },
+    { source: "Google Ads, OutsideClinic", date: "Nov 2024", text: "I reviewed the keywords we were bidding on in Google Ads and removed those that consistently delivered poor click-through and conversion rates, so we stopped paying for low-quality leads." },
+    { source: "Direct Mail creative refresh, OutsideClinic", date: "Mar 2026", text: "When Direct Mail performance dropped, I identified creative fatigue as a likely cause and proposed a quarterly creative calendar, then worked with an external agency on new creative for our May 2026 mailing." },
   ] },
   { code: "S8", category: "skill", title: "Apply e-commerce strategy", description: "Manage interfaces and the supply network of the organisation and customer by applying the appropriate E-commerce strategies and models available and whenever appropriate taking global engagements into account.", status: "in-progress", evidence: [
+    { project: "print-supplier-transition", date: "Sep 2026", text: "I led OutsideClinic's change of print supplier as part of a business-wide drive for supplier savings – running the negotiations, creating payment plans and helping select MBA, then aligning the SFTP data transfer, data proofing and mapping so the new supply chain worked from day one." },
     {
       source: "Online shop strategy project, OutsideClinic",
       date: "Apr – May 2025",
@@ -126,11 +131,12 @@ const KSBS = [
         { src: "evidence/shop-whats-going-wrong.jpg", caption: "Slide from my deck: diagnosing the shop's issues – products, pricing, system and visibility" },
       ],
     },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I manage relationships with suppliers and partners including Sagacity, StudioCertain, MBA Group and Paragon, aligning their delivery with OutsideClinic's commercial objectives." },
-    { project: "website-revamp", date: "2026 – Nov 2026", text: "I led the rebuild of OutsideClinic's website – the main online interface between the business and its customers – with a partner design agency." },
+    { project: "website-revamp", date: "Apr – Nov 2026", text: "On our new website, I worked through the e-commerce sub-section with our agency in workshops, then checked the e-commerce journey was working end to end before launch – the main online interface between OutsideClinic and its customers." },
+    { source: "WSA supplier partnership, OutsideClinic", date: "May – Aug 2026", text: "I chaired meetings with WSA, one of our hearing aid manufacturers, agreeing a calendar of upcoming projects and the marketing activity we'd run to support their goals, and later took their introduction call on a new hearing aid range as OutsideClinic's marketing lead." },
   ] },
   { code: "S9", category: "skill", title: "Apply the marketing mix", description: "Apply a marketing mix / digital marketing mix to meet customer expectations.", status: "in-progress", evidence: [
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I oversee a multi-channel acquisition mix across Direct Mail, Paid Social, PPC, SEO and CRM, balancing the channels to reach customers in the right place." },
+    { source: "2026 acquisition planning, OutsideClinic", date: "Dec 2025", text: "After a weak December, I worked with suppliers such as Sagacity and Paragon to plan our 2026 acquisition mix – testing new channels like door drops and national programmatic alongside proven ones like email and Direct Mail." },
+    { source: "Frame range launch, OutsideClinic", date: "Jul – Aug 2025", text: "For our new frame range launch, I helped deliver a joined-up mix: a scheduled email series, new website pages, updated social content and retention journey, and PR outreach to local editorials." },
     {
       source: "Hearing centre promotion, OutsideClinic",
       date: "Jan 2026",
@@ -139,11 +145,13 @@ const KSBS = [
         { src: "evidence/s2-bury-hearing-centre-email.jpg", caption: "Campaign update to stakeholders: targeting, creative sign-off and delivery (names redacted)" },
       ],
     },
+    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I oversee a multi-channel acquisition mix across Direct Mail, Paid Social, PPC, SEO and CRM, balancing the channels to reach customers in the right place." },
   ] },
   { code: "S10", category: "skill", title: "Analyse campaign performance", description: "Accurately observe, record and draw conclusions from all types statistical analysis of campaign performance, recognising inherent uncertainties and limitations with financial and budgetary requirements to demonstrate Return on Investment (ROI).", status: "in-progress", evidence: [
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I lead Direct Mail campaigns using CPA, CVR and ROI analysis to judge performance and decide where to invest." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I monitor Google Ads and Microsoft Ads performance and adjust targeting, spend and bidding to lower cost per acquisition and improve return on investment." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I report on key business KPIs across channels using GA4, Power BI and Infinity." },
+    { source: "Direct Mail creative refresh, OutsideClinic", date: "Mar 2026", text: "From November 2025, Direct Mail – our main source of leads – dropped noticeably in performance. The exact cause was hard to pin down from the data, so I weighed up the likely explanations, identified creative fatigue as the most probable, and proposed a quarterly creative calendar to test it." },
+    { source: "Performance reporting, OutsideClinic", date: "Feb – Oct 2026", text: "I report daily, weekly and monthly performance for every acquisition channel, and built an Excel reporting deck so internal teams and our agencies can review the data at any time." },
+    { source: "Marketing governance, OutsideClinic", date: "Aug 2026", text: "I contributed to the monthly marketing governance deck that justifies next month's marketing spend to SLT, using metrics such as booking-to-test % and ROAS per campaign." },
+    { source: "Campaign budgeting, OutsideClinic", date: "Dec 2024", text: "I helped budget campaign spend using data from previous campaigns, setting out clear KPIs and the expenses to track against them." },
   ] },
   { code: "S11", category: "skill", title: "Engage via email & social", description: "Engage communities through Email Marketing and Social Media to stimulate and encourage communication through positive discussion and engagement.", status: "complete", evidence: [
     {
@@ -154,15 +162,16 @@ const KSBS = [
     },
   ] },
   { code: "S12", category: "skill", title: "Apply data-led analysis", description: "Apply the appropriate tools for a data-led approach to analyse marketing information and platforms, data and social media and recognise what is actually important for insights and optimisation to provide solutions for marketing decisions.", status: "in-progress", evidence: [
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I use GA4, Power BI, SEMrush, Google Search Console and Infinity to analyse cross-channel performance and pick out the insights that matter for optimisation." },
-    { project: "webform-relaunch", date: "Dec 2025 – Feb 2026", text: "Before redesigning the company webform, I used market-relevant insight and data to decide what the new design needed to achieve, so the relaunch was based on evidence rather than opinion." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I use CPA, CVR and ROI analysis to make data-led decisions on Direct Mail campaigns." },
+    { source: "Paid media analysis, OutsideClinic", date: "Dec 2024", text: "Working closely with our paid media manager, I used Google Analytics and Search Console daily to calculate ROI and conversion rates, separating high-performing media from underperforming spend." },
+    { source: "SEO audit, OutsideClinic", date: "Sep 2025", text: "With our Senior Account Manager, I worked through a SEMrush site-health audit of our website, identifying the SEO improvements that would sustain our growth in organic views and bookings." },
+    { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "Before redesigning the company webform, I used market-relevant insight and data to decide what the new design needed to achieve, so the relaunch was based on evidence rather than opinion." },
+    { source: "Performance reporting, OutsideClinic", date: "Feb – Oct 2026", text: "With our data analyst, I built Power BI dashboards to track campaign performance against ROI, strengthening the data analysis behind our acquisition decisions." },
   ] },
   { code: "S13", category: "skill", title: "Contribute to strategy", description: "Contribute to business, planning and marketing strategies to recognise and respond quickly to opportunities and customer requirements whilst embracing change.", status: "in-progress", evidence: [
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I oversee OutsideClinic's multi-channel acquisition strategy, adapting the mix across Direct Mail, Paid Social, PPC, SEO and CRM." },
-    { project: "brand-refresh", date: "Mar 2026 – Oct 2026", text: "I contributed to OutsideClinic's brand strategy by co-leading the client side of a full brand identity relaunch with an external design agency, guiding internal stakeholders through the change and keeping the project moving to deadline." },
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "I led the move to HubSpot CRM, changing how the business manages customer journeys and sales pipelines." },
-    { project: "website-revamp", date: "2026 – Nov 2026", text: "I led the website rebuild, a major change to how the business presents itself online." },
+    { project: "brand-refresh", date: "Aug 2025 – Nov 2026", text: "As OutsideClinic's main point of contact with StudioCertain on the brand refresh, I identified areas for improvement with the agency, taking into account the current market and customer preferences, and helped steer the business through the change." },
+    { source: "Audiology referrals workshop, OutsideClinic", date: "Apr 2026", text: "In a workshop on Audiology referrals, we found that cross-sales from Optics make up around 80% of our Audio database each month. We used this to look at how to grow referrals and attract customers through new routes." },
+    { source: "Marketing strategic plan, OutsideClinic", date: "Apr 2025", text: "Using what I learned about marketing communications planning, I started a strategic marketing plan for OutsideClinic to give our incoming Marketing Operations Manager an action plan and actionable insight." },
+    { source: "Acquisition strategy workshop, London", date: "Apr 2026", text: "I spent a day in London with our partners and agencies in a workshop on our acquisition strategy – revisiting our target demographic, analysing our market and competitors, and creating new content for the year ahead." },
   ] },
   { code: "S14", category: "skill", title: "Read business intelligence", description: "Identify, recognise and understand internal and external business intelligence and factors that may impact future operations.", status: "in-progress", evidence: [
     {
@@ -173,13 +182,15 @@ const KSBS = [
         { src: "evidence/k1-competitor-research.jpg", caption: "Competitor research board: landscape, comparison matrix, messaging, SWOT and PESTLE" },
       ],
     },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I analyse internal performance data across channels in GA4, Power BI and Infinity and report on key business KPIs, flagging trends that could affect future plans." },
+    { source: "Seasonal planning, OutsideClinic", date: "Nov 2026", text: "Our bookings drop sharply ahead of the winter holidays, as customers wait until the new year. Using this, we reduced acquisition spend for December and shifted focus to retargeting previous customers by email." },
+    { source: "Audiology referrals workshop, OutsideClinic", date: "Apr 2026", text: "Internal data showed that cross-sales from Optics make up around 80% of our Audio database each month – a dependency we explored in a workshop to plan new ways of attracting Audio customers." },
+    { source: "Competitor mapping, OutsideClinic", date: "Nov 2024", text: "During our early brand refresh talks, I helped map our main competitors with a SWOT analysis, then reviewed their best-performing campaigns to judge which ideas we could learn from." },
   ] },
   { code: "S15", category: "skill", title: "Brief stakeholders", description: "Interpret, communicate and brief internal or external stakeholders on digital business requirements.", status: "in-progress", evidence: [
-    { project: "website-revamp", date: "2026 – Nov 2026", text: "On the website rebuild, I was the link between our partner design agency and internal stakeholders – creating and proofing concepts and content, communicating them internally and securing approvals." },
-    { project: "webform-relaunch", date: "Dec 2025 – Feb 2026", text: "On the webform relaunch, I worked between an external agency and our internal IT team, communicating the business's requirements so the rebuilt form could be implemented live." },
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "Throughout the HubSpot implementation, I kept stakeholders from employee level through to SLT and suppliers informed, briefing each group on what the new CRM meant for them." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I brief suppliers and partners including Sagacity, StudioCertain, MBA Group and Paragon, keeping their delivery aligned with our commercial objectives." },
+    { project: "website-revamp", date: "Apr – Nov 2026", text: "On the website rebuild, I was the link between our partner design agency and internal stakeholders – creating and proofing concepts and content, communicating them internally and securing approvals." },
+    { source: "SEO agency tender, OutsideClinic", date: "Feb 2026", text: "When we went out to tender for SEO, I ran a SEMrush audit of our website, highlighted the areas for improvement and used them to write the brief for agencies." },
+    { source: "Refer-a-friend project, OutsideClinic", date: "Aug – Nov 2026", text: "On our refer-a-friend project, I co-hosted a day of back-to-back briefings with the Process Improvement, Contact Centre, Lab, Complaints Resolution and Scheduling teams to prepare the rollout." },
+    { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "On the webform relaunch, I worked between an external agency and our internal IT team, communicating the business's requirements so the rebuilt form could be implemented live." },
   ] },
 
   // KNOWLEDGE
@@ -192,15 +203,21 @@ const KSBS = [
         { src: "evidence/k1-competitor-research.jpg", caption: "Competitor research board: landscape, comparison matrix, messaging, SWOT and PESTLE" },
       ],
     },
+    { source: "AI search visibility, OutsideClinic", date: "Oct 2025", text: "With a colleague, I met Profound AI to explore how AI is changing search – in particular how OutsideClinic can appear in answers from AI assistants such as ChatGPT and Perplexity, as well as in traditional search engines." },
+    { source: "The Marketing Meetup webinar", date: "Feb 2025", text: "The Marketing Meetup's webinar on AI agents showed me how quickly AI is changing marketing work. Since then I've changed how I use AI platforms day to day, and I have a clearer view of the complex work these agents can now support." },
+    { source: "University of Portsmouth – Digital Content Creation", date: "Jun 2025", text: "For my Digital Content Creation assignment, I tested different generative AI tools to see how they could be applied to content production – a shift that is changing how marketing content is made." },
   ] },
   { code: "K2", category: "knowledge", title: "Organic vs paid visibility", description: "Natural/organic and paid marketing to increase the visibility and promotion of websites.", status: "in-progress", evidence: [
+    { source: "Careers website SEO, OutsideClinic", date: "Nov 2024", text: "I audited our Careers sub-domain and rewrote its meta titles and descriptions, raising its SEO optimisation score from around 75% to 90%." },
+    { source: "Google Ads, OutsideClinic", date: "Nov 2024", text: "On the paid side, I refined our Google Ads keywords and locations to maximise lead volume, and removed keywords that consistently delivered poor conversion rates." },
+    { source: "SEO agency tender, OutsideClinic", date: "Feb 2026", text: "When we tendered for an SEO agency to manage our organic visibility, I ran a SEMrush audit of the site and used it to write the agency brief." },
     { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I manage technical SEO and keyword-led content to grow organic visibility, delivering sustained month-on-month and year-on-year organic growth." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "Alongside organic, I manage paid search on Google Ads and Microsoft Ads, so I work with both sides of search visibility day to day." },
   ] },
   { code: "K3", category: "knowledge", title: "Brand theory in practice", description: "The leading marketing theorists and practitioners when managing and implementing brand equity, brand awareness and strategic brand management.", status: "in-progress", evidence: [
-    { project: "brand-refresh", date: "Mar 2026 – Oct 2026", text: "Co-leading the client side of OutsideClinic's brand refresh developed my understanding of strategic brand management – protecting brand equity through a full identity relaunch while managing sign-off on assets and copy across internal stakeholders." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I manage our social channels to support brand awareness across Facebook, Instagram, LinkedIn, TikTok and YouTube." },
+    { project: "brand-refresh", date: "Aug 2025 – Nov 2026", text: "On the brand refresh, I took part in the agency pitches to reposition our brand – its image, story and design – then worked as our main point of contact with StudioCertain, managing sign-off on assets and copy until the new brand launched alongside our website on 11 November 2026." },
+    { source: "Brand reputation research, OutsideClinic", date: "Oct 2024", text: "After a survey on our brand was shared internally, I joined the marketing team in investigating OutsideClinic's reputation within our target demographic, and the stigma attached to products such as hearing aids." },
     { source: "University of Portsmouth – UX Design module", date: "Apr 2026", text: "My UX Design report evaluated how effectively OutsideClinic's website reflects the brand's positioning – trust, clinical authority and warmth – identifying a gap between brand intent and the online experience, and recommending how to close it." },
+    { source: "Social media handover, OutsideClinic", date: "Aug 2025", text: "When a new colleague took over social media, I trained her on our brand guidelines and our platform-specific tone of voice, so the brand stayed consistent across channels." },
   ] },
   { code: "K4", category: "knowledge", title: "Professional bodies & emerging trends", description: "Professional bodies and their insights into emerging technologies, trends and themes within the digital marketing environment.", status: "in-progress", evidence: [
     {
@@ -212,11 +229,13 @@ const KSBS = [
         { src: "evidence/k4-ai-agents-webinar-registration.jpg", caption: "Webinar registration confirmation" },
       ],
     },
+    { source: "MAD//Fest London", date: "Jul 2025", text: "I attended MAD//Fest London with the marketing team – a day of talks from leading marketers and major brands on how they achieved success, including sessions on AI." },
+    { source: "Industry trends research", date: "Jul 2025", text: "Over the summer, I researched the social media trends expected for 2025 to find an edge for OutsideClinic's social channels." },
+    { source: "Agency mentoring, OutsideClinic", date: "Nov 2026", text: "When a senior figure from one of our agencies visited, I spent the day with him discussing the wider marketing environment, where the industry is heading and my own development." },
   ] },
   { code: "K5", category: "knowledge", title: "Customer insight & retention", description: "Customer insight, strategic relationships, acquisition and focus of customers, taking into account the customer experience and retention/loyalty.", status: "in-progress", evidence: [
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "Through the HubSpot implementation, I designed automated lifecycle journeys across email, SMS and print aimed at improving repeat purchase rate and customer lifetime value, applying my understanding of customer retention and loyalty." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I oversee customer acquisition across Direct Mail, Paid Social, PPC, SEO and CRM, using CPA, CVR and ROI analysis to understand how each channel performs." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I run segmented email campaigns aimed at both acquisition and retention audiences." },
+    { project: "rebook-journey", date: "May 2025", text: "With our Process Improvement Manager, I designed an automated rebook journey for optics customers – reminders, information and guides researched to bring them back to our service. Within a few months, rebooks were up 50% month-on-month, increasing customer lifetime value." },
+    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "Through the HubSpot implementation, I designed automated lifecycle journeys across email, SMS and print aimed at improving repeat purchase rate and customer lifetime value, applying my understanding of customer retention and loyalty." },
     {
       source: "Customer journey mapping, OutsideClinic",
       date: "Oct 2026",
@@ -225,6 +244,7 @@ const KSBS = [
         { src: "evidence/s1-customer-journey-map.jpg", caption: "Customer journey map built in FigJam: stages, channels, purpose and decision logic" },
       ],
     },
+    { source: "Buyer personas, OutsideClinic", date: "Oct 2024", text: "I researched and built buyer personas for OutsideClinic – one optics and one audiology customer – covering demographics, income, lifestyle and goals, to sharpen how we target and speak to each group." },
   ] },
   { code: "K6", category: "knowledge", title: "B2B relationships via social", description: "How to foster business-to-business (B2B) marketing relationships through social media to launch products based on price and popularity.", status: "in-progress", evidence: [
     {
@@ -243,28 +263,35 @@ const KSBS = [
         { src: "evidence/k6-care-workers-charity-linkedin.jpg", caption: "OutsideClinic LinkedIn post supporting a partner's charity prize draw" },
       ],
     },
+    { source: "WSA supplier partnership, OutsideClinic", date: "May – Aug 2026", text: "I built our relationship with WSA, one of our hearing aid manufacturers – chairing meetings to agree a calendar of projects and the marketing activity to support their product launches, including a new hearing aid range." },
+    { source: "Paid Social agency onboarding, OutsideClinic", date: "Feb 2026", text: "I onboarded our new Paid Social agency, Growth Shop, and built a working relationship with them, learning paid social best practice and industry standards over several calls." },
   ] },
   { code: "K7", category: "knowledge", title: "Paid, owned & earned media", description: "The types of online and offline paid, owned and earned media, and how this works together.", status: "in-progress", evidence: [
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "My role covers paid media (Google Ads, Microsoft Ads, Meta and Direct Mail) and owned channels (website, SEO, email and social), and I oversee how they work together in our acquisition strategy." },
+    { source: "Paid and owned media, OutsideClinic", date: "Nov 2024", text: "After a lecture on the POEM model, I applied it at work: for paid media, I refined our Google Ads keywords and locations to maximise leads; for owned media, I audited our social channels and drafted new posts." },
+    { source: "Frame range launch, OutsideClinic", date: "Jul – Aug 2025", text: "For our new frame range launch, I used owned and earned media together: a scheduled email series, new website pages, updated social content and retention journey, and PR outreach to local editorials." },
+    { source: "PR workshop, OutsideClinic", date: "Oct 2026", text: "To grow organic bookings without extra spend, I co-ran a PR workshop: reviewing our best-performing past PR and industry examples, building a contact list of relevant publications, and planning earned-media pieces around sponsored months, charity work and awareness activity." },
+    { source: "2026 acquisition planning, OutsideClinic", date: "Dec 2025", text: "Planning our 2026 acquisition mix, I weighed offline paid channels such as door drops and Direct Mail against online ones such as national programmatic, alongside our owned email channel." },
   ] },
   { code: "K8", category: "knowledge", title: "Regulation, data protection & ethics", description: "Digital marketing regulatory requirements, data protection, compliance and ethics, both national and international.", status: "in-progress", evidence: [
+    { source: "GDPR permissions review, OutsideClinic", date: "Sep 2025", text: "I found that we didn't hold the correct permissions for some marketing contacts, so I worked with our Data Protection Officer to rewrite the GDPR consent wording on our online booking form and in our contact centre script." },
     { source: "CRM content & data protection, OutsideClinic", date: "Sep 2024 – present", text: "Data protection and ethics are at the forefront of every campaign I run. As the lead on all content creation in our CRM, I work with our Data Protection Officer to create new privacy policies, agree terms and conditions, and update existing policies, so that how we collect and use customer data is compliant and transparent." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "Across our CRM and email platforms – DotDigital and MBA Pulse, and previously HubSpot – I make sure email and SMS campaigns only go to customers who have given the right consent, with unsubscribes and suppression lists honoured in line with GDPR and PECR." },
     { source: "Hearing centre promotion, OutsideClinic", date: "Jan 2026", text: "For the Bury St Edmunds door drop, I worked with our data supplier to make sure the household data and demographic targeting we used were sourced and handled in line with GDPR." },
     { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "Because we market healthcare services, I check ad and direct mail copy against the ASA/CAP rules on health claims – focusing on the experience and benefits of our service rather than making clinical promises." },
   ] },
   { code: "K9", category: "knowledge", title: "International & multichannel marketing", description: "The Digital Marketing environment for International marketing and multichannel marketing, for agencies as well as client.", status: "in-progress", evidence: [
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I work across multichannel marketing every day – Direct Mail, Paid Social, PPC, SEO and CRM – and manage agency partners from the client side." },
+    { source: "Agency placement, StudioCertain & MBA", date: "Jul 2026", text: "I spent three days working alongside our agency StudioCertain and its digital arm MBA in their London office, seeing campaign work from the agency side as well as the client side." },
+    { source: "Acquisition channels, OutsideClinic", date: "Oct 2025 – present", text: "Since October 2025, I've run the day-to-day of all our acquisition channels – Direct Mail, cold email, PAM, Paid Social and PPC – managing the agencies behind them from the client side." },
+    { source: "Agency pitches, OutsideClinic", date: "Aug 2025 – Apr 2026", text: "I've sat on the client side of agency pitches for both our brand repositioning and our website and CRO project, where I was project owner." },
+    { source: "Paid Social agency onboarding, OutsideClinic", date: "Feb 2026", text: "I onboarded our Paid Social agency, Growth Shop, briefing them on OutsideClinic and agreeing how we'd work together." },
   ] },
   { code: "K10", category: "knowledge", title: "Stakeholder & commercial awareness", description: "Stakeholder and customer requirements, commercial awareness and business improvement processes that are relevant to campaign management.", status: "in-progress", evidence: [
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "Implementing HubSpot meant balancing the requirements of employees, SLT and suppliers, keeping each group informed throughout so the new CRM met the business's needs and was adopted smoothly through staff training." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I manage supplier and partner relationships and keep their delivery aligned with OutsideClinic's commercial objectives." },
-    { project: "website-revamp", date: "2026 – Nov 2026", text: "On the website rebuild, I aligned internal stakeholders and secured approvals, balancing their requirements with the delivery timeline." },
+    { project: "print-supplier-transition", date: "Sep 2026", text: "Our supplier change was driven by a business-wide push for savings. I led the negotiations with candidate print suppliers, created the key documents and payment plans, and helped choose the partner that best met our commercial needs." },
+    { source: "Audiology commercial journey project, OutsideClinic", date: "May – Jun 2026", text: "On the Audiology commercial journey project, I used Lean and Kaizen process improvement principles with our Process Improvement Officer to plan the work and workflows, then reviewed each person's progress at a follow-up two weeks later." },
+    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "Implementing HubSpot meant balancing the requirements of employees, SLT and suppliers, keeping each group informed throughout so the new CRM met the business's needs and was adopted smoothly through staff training." },
+    { project: "website-revamp", date: "Apr – Nov 2026", text: "On the website rebuild, I aligned internal stakeholders and secured approvals, balancing their requirements with the delivery timeline." },
   ] },
   { code: "K11", category: "knowledge", title: "Digital & interface design", description: "Digital graphic design, interface design, and authoring.", status: "in-progress", evidence: [
-    { project: "website-revamp", date: "2026 – Nov 2026", text: "On the website rebuild, I created and proofed design concepts and content with our partner agency, applying interface design principles to the new site." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I build landing pages in Unbounce and Craft CMS, laying out content and calls to action for each campaign." },
-    { project: "brand-refresh", date: "Mar 2026 – Oct 2026", text: "On the brand refresh, I reviewed new design assets and copy, requesting changes where needed before sign-off." },
+    { project: "website-revamp", date: "Apr – Nov 2026", text: "On the new website, I reviewed design, copy and content with our agency – refining the site for the new branding and tailoring its headless CMS to how we work." },
     {
       source: "University of Portsmouth – UX Design module",
       date: "Apr 2026",
@@ -274,11 +301,12 @@ const KSBS = [
         { src: "evidence/ux-about-us-prototype.jpg", caption: "About Us prototype" },
       ],
     },
+    { source: "Careers website relaunch, OutsideClinic", date: "Feb 2026", text: "I revamped our careers website and set it live on its new platform, authoring the updated content and case studies in line with our new tone of voice and colours." },
+    { source: "Social media, OutsideClinic", date: "Jun 2025", text: "When I took on social media, I designed our posts in Adobe Express and planned them in a ClickUp content calendar." },
   ] },
   { code: "K12", category: "knowledge", title: "User experience", description: "The user experience, and how to maximise engagement.", status: "in-progress", evidence: [
-    { project: "webform-relaunch", date: "Dec 2025 – Feb 2026", text: "The webform relaunch put user experience at the centre: I used insight and data to shape a redesigned form, rebuilt from the ground up and implemented live on the website." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I improve landing pages through structured testing and UX optimisation to increase engagement and conversions." },
-    { project: "website-revamp", date: "2026 – Nov 2026", text: "On the website rebuild, I created and proofed concepts with our partner agency with the user's experience of the new site in mind." },
+    { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "Our webform's unclear purpose – part booking, part enquiry – caused funnel leakage and drop-outs. I led its redesign with our developers at BuiltByBuffalo to streamline the form and reduce friction, using insight and data to shape the new design." },
+    { project: "website-revamp", date: "Apr – Nov 2026", text: "I worked through the UX of our new website with our agency in workshops and design reviews, refining navigation and the e-commerce journey before launch." },
     {
       source: "University of Portsmouth – UX Design module",
       text: "In my UX Design module, I carried out a UX assessment of the OutsideClinic website, evaluating usability, accessibility and trust for older adults, carers and people with mobility limitations, and recommended improvements.",
@@ -287,10 +315,9 @@ const KSBS = [
         { src: "evidence/ux-homepage-prototype.jpg", caption: "Homepage prototype designed from the UX analysis" },
       ],
     },
+    { source: "Website UX review, OutsideClinic", date: "Feb 2026", text: "Ahead of our rebrand, I reviewed our current website's UX and UI so the new site would keep clear navigation and accessible text and colours." },
   ] },
   { code: "K13", category: "knowledge", title: "Funnels, segmentation & attribution", description: "Segmentation, targeting and application of sales funnel, path to purchase, and customer attribution.", status: "in-progress", evidence: [
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "In HubSpot, I built bespoke sales pipelines, funnels and segmented customer journeys, mapping the customer's path to purchase and the follow-up that encourages repeat purchases." },
-    { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I segment audiences for email campaigns by acquisition and retention stage, and A/B test to see what works for each group." },
     {
       source: "Customer journey mapping, OutsideClinic",
       date: "Oct 2026",
@@ -307,6 +334,8 @@ const KSBS = [
         { src: "evidence/s2-bury-hearing-centre-email.jpg", caption: "Campaign update to stakeholders: targeting, creative sign-off and delivery (names redacted)" },
       ],
     },
+    { source: "Email journey mapping, OutsideClinic", date: "Oct 2024", text: "I mapped our email marketing against each stage of the customer journey – pre-sale, during sale and after sale – planning content for each path, such as re-engagement offers after a cancellation and educational content before a test rather than a hard sell." },
+    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "In HubSpot, I built bespoke sales pipelines, funnels and segmented customer journeys, mapping the customer's path to purchase and the follow-up that encourages repeat purchases." },
   ] },
   { code: "K14", category: "knowledge", title: "E-commerce fundamentals", description: "E-commerce and the importance of product descriptions, images, site layout and what makes a good online shopping experience.", status: "in-progress", evidence: [
     {
@@ -320,24 +349,24 @@ const KSBS = [
         { src: "evidence/k14-online-shop-email.jpg", caption: "Project kick-off email to agency partners, with my initial slide deck (contacts and figures redacted)" },
       ],
     },
+    { project: "website-revamp", date: "Apr – Nov 2026", text: "In workshops with our agency, I worked through the e-commerce sub-section of our new website – how products are presented and how the shopping journey works." },
+    { project: "website-revamp", date: "Apr – Nov 2026", text: "Before our new website launched on 11 November 2026, I checked the e-commerce side was working end to end, alongside visual style, links and team accounts." },
+    { source: "Frame range launch, OutsideClinic", date: "Jul – Aug 2025", text: "For our new frame range, we created new website pages to present the refreshed range of frames and lenses ahead of the launch." },
   ] },
 
   // BEHAVIOURS – part of the standard, so kept for completeness, but
   // deliberately not the focus of this portfolio (see filter default in script.js)
   { code: "B1", category: "behaviour", title: "Communication", description: "Ability to communicate and actively listen at all levels.", status: "in-progress", evidence: [
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "On the HubSpot implementation, I communicated with everyone from employees to SLT and suppliers, and trained staff on the new system." },
-    {
-      source: "Hearing Dogs for Deaf People partnership",
-      date: "Aug 2025",
-      text: "As the key contact for our charity partner, Hearing Dogs for Deaf People, I communicated with their fundraising team and our own colleagues to plan events and activities.",
-      images: [
-        { src: "evidence/k6-hearing-dogs-email.jpg", caption: "Correspondence with Hearing Dogs for Deaf People planning fundraising activity (contact details redacted)" },
-      ],
-    },
+    { source: "Refer-a-friend project, OutsideClinic", date: "Aug – Nov 2026", text: "On our refer-a-friend project, I co-hosted a day of back-to-back briefings with five departments – Process Improvement, Contact Centre, Lab, Complaints Resolution and Scheduling – to prepare the rollout." },
+    { source: "WSA supplier partnership, OutsideClinic", date: "May – Aug 2026", text: "I chaired two meetings between OutsideClinic and WSA, one of our hearing aid manufacturers, agreeing a calendar of upcoming projects and supporting marketing activity." },
+    { source: "Social media handover, OutsideClinic", date: "Aug 2025", text: "When a new colleague took over social media, I spent a day training her on our tone of voice, the ideas we were testing and our brand guidelines." },
+    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "On the HubSpot implementation, I communicated with everyone from employees to SLT and suppliers, and trained staff on the new system." },
   ] },
   { code: "B2", category: "behaviour", title: "Resilience & teamwork", description: "Ability to work under pressure and unsupervised, and interact effectively within teams.", status: "in-progress", evidence: [
-    { project: "webform-relaunch", date: "Dec 2025 – Feb 2026", text: "On the webform relaunch, I worked across teams – an external agency and our internal IT department – to deliver the project." },
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "During the HubSpot implementation, I delivered a new CRM on time alongside my day-to-day campaign work, working with SLT, suppliers and staff across the business to keep the project moving." },
+    { source: "Acquisition channels, OutsideClinic", date: "Oct 2025 – present", text: "When my line manager left in October 2025 and the team shrank from seven people to two, I took on day-to-day ownership of all acquisition channels – Direct Mail, cold email, PAM, Paid Social and PPC – working largely unsupervised and bringing in agency support to keep delivery on track." },
+    { source: "Seasonal email campaign, OutsideClinic", date: "Nov 2026", text: "With December spend reduced but booking targets unchanged, I spent a full day building six emails with follow-ups and journeys so they were ready to deliver bookings on time." },
+    { project: "website-revamp", date: "Apr – Nov 2026", text: "On launch day for our new website, I handled last-minute refinements around the DNS switch, released the launch comms, and fixed teething issues as they were raised." },
+    { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "On the webform relaunch, I worked across teams – an external agency and our internal IT department – to deliver the project." },
   ] },
   { code: "B3", category: "behaviour", title: "Inclusion & impact awareness", description: "Consider the impact of work on others, especially where related to culture, diversity and equality.", status: "in-progress", evidence: [
     {
@@ -349,31 +378,32 @@ const KSBS = [
         { src: "evidence/ux-homepage-prototype.jpg", caption: "Homepage prototype: fewer competing calls to action and warmer, human-centred design" },
       ],
     },
+    { source: "Field research, OutsideClinic", date: "Apr 2026", text: "I spent a day in field appointments with one of our optometrists to understand our customers – many of them older people seen in their own homes – so our marketing stays respectful and relevant to them." },
+    { source: "Website UX review, OutsideClinic", date: "Feb 2026", text: "Ahead of our rebrand, I reviewed the website with accessibility in mind – checking for clear navigation and accessible text and colours for all users." },
+    { source: "University of Portsmouth – Digital Storytelling", date: "Sep – Dec 2025", text: "For my Digital Storytelling assessment, I explored workplace culture at OutsideClinic, speaking with colleagues in IT, Scheduling, Recruitment and Professional Services about the impact of culture on our workforce. I received a First for the presentation." },
   ] },
   { code: "B4", category: "behaviour", title: "Quality & deadlines", description: "Demonstrate business disciplines and compliance with procedures and principles to ensure work is of high quality and fit for purpose, with high attention to detail and the ability to work to deadlines.", status: "in-progress", evidence: [
-    { project: "brand-refresh", date: "Mar 2026 – Oct 2026", text: "On the brand refresh, I managed sign-off on assets and copy, flagged and requested changes where needed, and held the line on deadlines once designs were locked." },
-    { project: "website-revamp", date: "2026 – Nov 2026", text: "On the website rebuild, I set and enforced the delivery timeline with our partner agency to keep the project on track." },
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "I delivered the HubSpot implementation on time, with staff training built in for a smooth handover." },
+    { project: "website-revamp", date: "Apr – Nov 2026", text: "Before our new website went live on 11 November 2026, I ran final checks across the site – visual style, dead links, team accounts and the e-commerce journey – to make sure the launch was smooth." },
+    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "Before HubSpot went live on 28 April 2025, I rigorously tested every integration and customer journey to make sure they flowed correctly, and delivered the implementation with staff training built in." },
+    { project: "brand-refresh", date: "Aug 2025 – Nov 2026", text: "On the brand refresh, I managed sign-off on assets and copy, flagged and requested changes where needed, and held the line on deadlines once designs were locked." },
+    { project: "print-supplier-transition", date: "Sep 2026", text: "During our print supplier transition, I documented the process and transition plan with MBA and set up data proofing and mapping, so every mailing met our standards." },
   ] },
   { code: "B5", category: "behaviour", title: "Integrity & data security", description: "Show integrity and respect for confidentiality and data security in work and personal situations.", status: "in-progress", evidence: [
     { source: "CRM content & data protection, OutsideClinic", date: "Sep 2024 – present", text: "Integrity and data security are central to how I work. As CRM content lead, I collaborate closely with our Data Protection Officer on privacy policies and terms and conditions, and make sure customer data is only ever used in the ways customers have agreed to." },
-    { project: "hubspot-implementation", date: "Sep 2024 – Feb 2025", text: "During the HubSpot implementation, I made sure customer data was migrated and stored securely, with access restricted by role so staff could only see the records they needed." },
+    { project: "print-supplier-transition", date: "Sep 2026", text: "When we moved to a new print supplier, I set up secure SFTP transfer of the customer data used in our mailings, with data proofing and mapping to protect its accuracy." },
+    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "During the HubSpot implementation, I made sure customer data was migrated and stored securely, with access restricted by role so staff could only see the records they needed." },
     { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I respect commercial confidentiality – keeping internal performance figures out of external materials, and redacting colleague and customer details from anything shared publicly, including the evidence in this portfolio." },
   ] },
   { code: "B6", category: "behaviour", title: "CPD & enthusiasm", description: "Be enthusiastic and have a thorough and flexible approach to work and to personal development through CPD and life-long learning.", status: "in-progress", evidence: [
     { source: "University of Portsmouth", date: "Ongoing", text: "I'm studying for a BA (Hons) Digital Marketing degree apprenticeship at the University of Portsmouth alongside my full-time role, applying what I learn to my day-to-day work." },
-    {
-      source: "The Marketing Meetup webinar",
-      date: "Feb 2025",
-      text: "I attend industry webinars to keep my skills current – for example, The Marketing Meetup's session on AI agents, which changed how I use AI tools at work.",
-      images: [
-        { src: "evidence/k4-ai-agents-webinar-invite.jpg", caption: "Calendar booking for The Marketing Meetup webinar on AI agents" },
-        { src: "evidence/k4-ai-agents-webinar-registration.jpg", caption: "Webinar registration confirmation" },
-      ],
-    },
+    { source: "Agency placement, StudioCertain & MBA", date: "Jul 2026", text: "I arranged to spend three days working with our agency StudioCertain and its digital arm MBA in their London office, to learn how an agency runs its work." },
+    { source: "MAD//Fest London", date: "Jul 2025", text: "I attended MAD//Fest London, a day of talks from leading marketers and brands, including sessions on AI." },
+    { source: "Process improvement pilot, OutsideClinic", date: "Jun 2026", text: "I volunteered for a process improvement pilot run by a colleague, learning the theory and practical skills of process improvement and how they apply at OutsideClinic." },
   ] },
   { code: "B7", category: "behaviour", title: "Structured problem solving", description: "Logical thinking and a creative approach to problem solving to systematically analyse and apply structured techniques to complex systems and situations.", status: "in-progress", evidence: [
-    { project: "webform-relaunch", date: "Dec 2025 – Feb 2026", text: "For the webform relaunch, I used insight and data to work out what needed to change before redesigning the form from the ground up." },
+    { source: "Direct Mail creative refresh, OutsideClinic", date: "Mar 2026", text: "When Direct Mail – our main lead source – dropped in performance from November 2025, I worked through the possible causes and identified creative fatigue, as our creative had barely changed in two years. I proposed a quarterly creative calendar, which was agreed, and worked with an external agency on new creative for our May mailing." },
+    { source: "Audiology commercial journey project, OutsideClinic", date: "May – Jun 2026", text: "On the Audiology commercial journey project, I helped apply Lean and Kaizen techniques to map the journey and build workflows, then created email templates for the Audio Sales team and automated journeys for when customers miss our calls." },
+    { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "I traced customer drop-outs on our webform to its unclear purpose – part booking, part enquiry – and fixed it by giving the form one clear direction and removing friction." },
     { source: "Hearing centre promotion, OutsideClinic", date: "Jan 2026", text: "Our inherited hearing centres posed a new problem: driving footfall to a physical store when our model is built on home visits. I broke it down by running a single-centre pilot in Bury St Edmunds, with a clearly defined local audience, so we could learn from one centre first." },
   ] },
 ];
