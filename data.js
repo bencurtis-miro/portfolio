@@ -105,7 +105,7 @@ const PROJECTS = [
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
     // e.g. "~30% more webform conversions") and the Results box appears.
-    results: ["[Place result here]"],
+    results: ["15.2% of audiology paid web leads converted in the first month, against ~15% on the previous system", "Conversion rose to 25.9% once uncontactable leads were excluded"],
     link: "",
   },
   {

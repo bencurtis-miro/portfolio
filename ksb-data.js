@@ -77,10 +77,25 @@ const KSBS = [
     { source: "Frame range launch, OutsideClinic", date: "Jul – Aug 2025", text: "When OutsideClinic refreshed its whole range of frames and lenses, I helped take the new range to market. Product: the refreshed range itself, featured across our retention journey. Place: new pages on our website ahead of the 18 August 2025 launch. Promotion: a scheduled email series in the build-up, updated social content and PR outreach to local editorials." },
     { source: "Frimley store promotion, OutsideClinic", date: "Jun 2025", text: "To grow footfall at our Frimley audiology store, our team defined the store's target customer and built a MOSAIC profile of them, which we used to plan a door-drop campaign around the store's location." },
   ] },
-  { code: "S3", category: "skill", title: "Write for audience & channel", description: "Write and create content for the different audiences, online channels and create clear “Call to Actions” and user journeys.", status: "in-progress", evidence: [
-    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "As part of the HubSpot implementation, I built automated customer journeys across email, SMS and print, writing content for each audience and stage, and giving every touchpoint a clear call to action so customers knew their next step." },
+  { code: "S3", category: "skill", title: "Write for audience & channel", description: "Write and create content for the different audiences, online channels and create clear “Call to Actions” and user journeys.", status: "complete", evidence: [
+    {
+      project: "hubspot-implementation",
+      date: "Oct 2024 – Apr 2025",
+      text: "As part of the HubSpot implementation, I built automated customer journeys across email, SMS and print, including a cold-lead automation with tailored emails for each reason a customer declined – too expensive, not convenient, too busy – to win back lost leads.",
+      images: [
+        { src: "evidence/s3-hubspot-golive-update.jpg", caption: "My one-month HubSpot update to directors: conversion rates, cold-lead automation, staff trained and next steps (names and volumes redacted)" },
+      ],
+    },
     { source: "Careers website relaunch, OutsideClinic", date: "Feb 2026", text: "Our careers website had fallen out of date after changes to our tone of voice, colours and staff, so I revamped it and set the new platform live – rewriting the content, updating our staff case studies and making the calls to action clear: apply for a job, or call to enquire." },
-    { source: "Seasonal email campaign, OutsideClinic", date: "Nov 2026", text: "With December acquisition spend reduced for seasonality, I wrote and built six retargeting emails, each with follow-ups and its own journey, offering previous customers a reason to book – with copy and calls to action designed to deliver bookings on time." },
+    {
+      source: "Seasonal email campaign, OutsideClinic",
+      date: "Nov 2026",
+      text: "With December acquisition spend reduced for seasonality, I wrote and built six retargeting emails, each with follow-ups and its own journey, tailored to where customers had dropped out – for example, those who had a hearing test but didn't buy, and those whose booked visit didn't go ahead – each with a clear call to arrange a home visit.",
+      images: [
+        { src: "evidence/s3-email-quote-not-purchased.jpg", caption: "Email I created for customers who had a hearing test but didn't buy" },
+        { src: "evidence/s3-email-booked-not-tested.jpg", caption: "Email I created for customers who booked a hearing visit that didn't go ahead" },
+      ],
+    },
     { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "Our webform sat somewhere between a booking form and an enquiry form, so customers weren't clear on the next step and dropped out. I led its redesign with our web development agency, giving it one clear purpose and call to action and removing friction from the journey." },
   ] },
   { code: "S4", category: "skill", title: "Apply content marketing", description: "Demonstrate how to promote and apply content marketing effectively through the appropriate media channels, relationship management systems and communication platforms to ensure brand and cultural awareness are maintained throughout marketing strategies.", status: "complete", evidence: [
@@ -119,7 +134,14 @@ const KSBS = [
     { source: "Online shop strategy project, OutsideClinic", date: "Apr – May 2025", text: "On the online shop project, I drew on market and competitor analysis, website UX reviews and Google Analytics data to inform recommendations for the shop's future." },
   ] },
   { code: "S6", category: "skill", title: "Manage & report on projects", description: "Manage, plan, specify, lead and report on digital marketing projects.", status: "complete", evidence: [
-    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "I project-managed the end-to-end HubSpot CRM implementation at OutsideClinic: planning the build of live assets, customer journeys and sales pipelines, reporting progress to stakeholders from employee level through to SLT and suppliers, and delivering on time with staff training built in for a smooth handover." },
+    {
+      project: "hubspot-implementation",
+      date: "Oct 2024 – Apr 2025",
+      text: "I project-managed the end-to-end HubSpot CRM implementation at OutsideClinic: planning the build of live assets, customer journeys and sales pipelines, reporting progress to stakeholders from employee level through to SLT and suppliers, and delivering on time with staff training built in for a smooth handover.",
+      images: [
+        { src: "evidence/s3-hubspot-golive-update.jpg", caption: "My one-month HubSpot update to directors: conversion rates, cold-lead automation, staff trained and next steps (names and volumes redacted)" },
+      ],
+    },
     { project: "website-revamp", date: "Apr – Nov 2026", text: "As project owner for our new website, I ran the agency pitches, agreed the roadmap and sitemap at the discovery day (tracked in Trello), held regular check-ins and reviews with the agency, and led the project through to launch on 11 November 2026 – then reported on the new site's performance to our agency partners." },
     {
       project: "print-supplier-transition",
@@ -198,7 +220,15 @@ const KSBS = [
       imageCaption: "OutsideClinic Instagram post, featuring a patient's story following a home eye test.",
     },
     { source: "Halloween social campaign, OutsideClinic", date: "Oct 2025", text: "Our Halloween best-dressed competition across head office became social content – photos and a lab-team video – giving us our best-performing campaign of the year for impressions and interactions on LinkedIn and Instagram." },
-    { source: "Seasonal email campaign, OutsideClinic", date: "Nov 2026", text: "To keep customers engaged through our quietest season, I wrote and built six retargeting emails with follow-ups, each with its own journey, giving previous customers a reason to come back and book." },
+    {
+      source: "Seasonal email campaign, OutsideClinic",
+      date: "Nov 2026",
+      text: "To keep customers engaged through our quietest season, I wrote and built six retargeting emails with follow-ups, each with its own journey, giving previous customers a reason to come back and book.",
+      images: [
+        { src: "evidence/s3-email-quote-not-purchased.jpg", caption: "Email I created for customers who had a hearing test but didn't buy" },
+        { src: "evidence/s3-email-booked-not-tested.jpg", caption: "Email I created for customers who booked a hearing visit that didn't go ahead" },
+      ],
+    },
     { source: "Customer email refresh, OutsideClinic", date: "Feb 2025", text: "After a lecture on what makes advertising messages stick, I reviewed our customer emails and updated their design and content to make them more engaging." },
   ] },
   { code: "S12", category: "skill", title: "Apply data-led analysis", description: "Apply the appropriate tools for a data-led approach to analyse marketing information and platforms, data and social media and recognise what is actually important for insights and optimisation to provide solutions for marketing decisions.", status: "complete", evidence: [
@@ -333,7 +363,14 @@ const KSBS = [
   ] },
   { code: "K5", category: "knowledge", title: "Customer insight & retention", description: "Customer insight, strategic relationships, acquisition and focus of customers, taking into account the customer experience and retention/loyalty.", status: "complete", evidence: [
     { project: "rebook-journey", date: "May 2025", text: "With our Process Improvement Manager, I designed an automated rebook journey for optics customers – reminders, information and guides researched to bring them back to our service. Within a few months, rebooks were up 50% month-on-month, increasing customer lifetime value." },
-    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "Through the HubSpot implementation, I designed automated lifecycle journeys across email, SMS and print aimed at improving repeat purchase rate and customer lifetime value, applying my understanding of customer retention and loyalty." },
+    {
+      project: "hubspot-implementation",
+      date: "Oct 2024 – Apr 2025",
+      text: "Through the HubSpot implementation, I designed automated lifecycle journeys across email, SMS and print aimed at improving repeat purchase rate and customer lifetime value, applying my understanding of customer retention and loyalty.",
+      images: [
+        { src: "evidence/s3-hubspot-golive-update.jpg", caption: "My one-month HubSpot update to directors: conversion rates, cold-lead automation, staff trained and next steps (names and volumes redacted)" },
+      ],
+    },
     {
       source: "Customer journey mapping, OutsideClinic",
       date: "Oct 2026",
@@ -458,10 +495,18 @@ const KSBS = [
       text: "For the Bury St Edmunds hearing centre campaign, I worked with a data supplier to target households within a 20-minute drive of the centre, segmented by age (70+) and retail habits.",
       images: [
         { src: "evidence/s2-bury-hearing-centre-email.jpg", caption: "Campaign update to stakeholders: targeting, creative sign-off and delivery (names redacted)" },
+        { src: "evidence/b7-door-drop-rationale.jpg", caption: "My door-drop rationale: narrowing the catchment and audience step by step (costs redacted)" },
       ],
     },
     { source: "Email journey mapping, OutsideClinic", date: "Oct 2024", text: "I mapped our email marketing against each stage of the customer journey – pre-sale, during sale and after sale – planning content for each path, such as re-engagement offers after a cancellation and educational content before a test rather than a hard sell." },
-    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "In HubSpot, I built bespoke sales pipelines, funnels and segmented customer journeys, mapping the customer's path to purchase and the follow-up that encourages repeat purchases." },
+    {
+      project: "hubspot-implementation",
+      date: "Oct 2024 – Apr 2025",
+      text: "In HubSpot, I built bespoke sales pipelines, funnels and segmented customer journeys, mapping the customer's path to purchase and the follow-up that encourages repeat purchases.",
+      images: [
+        { src: "evidence/s3-hubspot-golive-update.jpg", caption: "My one-month HubSpot update to directors: conversion rates, cold-lead automation, staff trained and next steps (names and volumes redacted)" },
+      ],
+    },
   ] },
   { code: "K14", category: "knowledge", title: "E-commerce fundamentals", description: "E-commerce and the importance of product descriptions, images, site layout and what makes a good online shopping experience.", status: "complete", evidence: [
     {
@@ -496,9 +541,17 @@ const KSBS = [
       ],
     },
   ] },
-  { code: "B2", category: "behaviour", title: "Resilience & teamwork", description: "Ability to work under pressure and unsupervised, and interact effectively within teams.", status: "in-progress", evidence: [
+  { code: "B2", category: "behaviour", title: "Resilience & teamwork", description: "Ability to work under pressure and unsupervised, and interact effectively within teams.", status: "complete", evidence: [
     { source: "Acquisition channels, OutsideClinic", date: "Oct 2025 – present", text: "When my line manager left in October 2025 and the team shrank from seven people to two, I took on day-to-day ownership of all acquisition channels – Direct Mail, cold email, PAM, Paid Social and PPC – working largely unsupervised and bringing in agency support to keep delivery on track." },
-    { source: "Seasonal email campaign, OutsideClinic", date: "Nov 2026", text: "With December spend reduced but booking targets unchanged, I spent a full day building six emails with follow-ups and journeys so they were ready to deliver bookings on time." },
+    {
+      source: "Seasonal email campaign, OutsideClinic",
+      date: "Nov 2026",
+      text: "With December spend reduced but booking targets unchanged, I spent a full day building six emails with follow-ups and journeys so they were ready to deliver bookings on time.",
+      images: [
+        { src: "evidence/s3-email-quote-not-purchased.jpg", caption: "Email I created for customers who had a hearing test but didn't buy" },
+        { src: "evidence/s3-email-booked-not-tested.jpg", caption: "Email I created for customers who booked a hearing visit that didn't go ahead" },
+      ],
+    },
     { project: "website-revamp", date: "Apr – Nov 2026", text: "On launch day for our new website, I handled last-minute refinements around the DNS switch, released the launch comms, and fixed teething issues as they were raised." },
     { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "On the webform relaunch, I worked across teams – an external agency and our internal IT department – to deliver the project." },
   ] },
@@ -518,7 +571,14 @@ const KSBS = [
   ] },
   { code: "B4", category: "behaviour", title: "Quality & deadlines", description: "Demonstrate business disciplines and compliance with procedures and principles to ensure work is of high quality and fit for purpose, with high attention to detail and the ability to work to deadlines.", status: "complete", evidence: [
     { project: "website-revamp", date: "Apr – Nov 2026", text: "Before our new website went live on 11 November 2026, I ran final checks across the site – visual style, dead links, team accounts and the e-commerce journey – to make sure the launch was smooth." },
-    { project: "hubspot-implementation", date: "Oct 2024 – Apr 2025", text: "Before HubSpot went live on 28 April 2025, I rigorously tested every integration and customer journey to make sure they flowed correctly, and delivered the implementation with staff training built in." },
+    {
+      project: "hubspot-implementation",
+      date: "Oct 2024 – Apr 2025",
+      text: "Before HubSpot went live on 28 April 2025, I rigorously tested every integration and customer journey to make sure they flowed correctly, and delivered the implementation with staff training built in.",
+      images: [
+        { src: "evidence/s3-hubspot-golive-update.jpg", caption: "My one-month HubSpot update to directors: conversion rates, cold-lead automation, staff trained and next steps (names and volumes redacted)" },
+      ],
+    },
     {
       project: "brand-refresh",
       date: "Aug 2025 – Nov 2026",
@@ -569,10 +629,18 @@ const KSBS = [
     { source: "Data analysis learning, OutsideClinic", date: "Oct 2025 – Oct 2026", text: "I've spent time learning from our in-house data analyst – building Power BI dashboards and understanding the theory behind data analysis – to strengthen how I track campaign performance and ROI." },
     { source: "Process improvement pilot, OutsideClinic", date: "Jun 2026", text: "I volunteered for a process improvement pilot run by a colleague, learning the theory and practical skills of process improvement and how they apply at OutsideClinic." },
   ] },
-  { code: "B7", category: "behaviour", title: "Structured problem solving", description: "Logical thinking and a creative approach to problem solving to systematically analyse and apply structured techniques to complex systems and situations.", status: "in-progress", evidence: [
+  { code: "B7", category: "behaviour", title: "Structured problem solving", description: "Logical thinking and a creative approach to problem solving to systematically analyse and apply structured techniques to complex systems and situations.", status: "complete", evidence: [
     { source: "Direct Mail creative refresh, OutsideClinic", date: "Mar 2026", text: "When Direct Mail – our main lead source – dropped in performance from November 2025, I worked through the possible causes and identified creative fatigue, as our creative had barely changed in two years. I proposed a quarterly creative calendar, which was agreed, and worked with an external agency on new creative for our May mailing." },
     { source: "Audiology commercial journey project, OutsideClinic", date: "May – Jun 2026", text: "On the Audiology commercial journey project, I helped apply Lean and Kaizen techniques to map the journey and build workflows, then created email templates for the Audio Sales team and automated journeys for when customers miss our calls." },
     { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "I traced customer drop-outs on our webform to its unclear purpose – part booking, part enquiry – and fixed it by giving the form one clear direction and removing friction." },
-    { source: "Hearing centre promotion, OutsideClinic", date: "Jan 2026", text: "Our inherited hearing centres posed a new problem: driving footfall to a physical store when our model is built on home visits. I broke it down by running a single-centre pilot in Bury St Edmunds, with a clearly defined local audience, so we could learn from one centre first." },
+    {
+      source: "Hearing centre promotion, OutsideClinic",
+      date: "Jan 2026",
+      text: "Our inherited hearing centres posed a new problem: driving footfall to a physical store when our model is built on home visits. I tested it with a single-centre pilot in Bury St Edmunds and narrowed the audience step by step – a 25-mile radius could mean a 55-minute drive for our older customers, so I cut it to a 20-minute drive and overlaid MOSAIC groups, age 70+ and retail footprint, taking the target from over 430,000 households to around 49,000. I then projected results from industry-average response rates.",
+      images: [
+        { src: "evidence/b7-door-drop-rationale.jpg", caption: "My door-drop rationale: narrowing the catchment and audience step by step (costs redacted)" },
+        { src: "evidence/s2-bury-hearing-centre-email.jpg", caption: "My update to stakeholders on targeting, sign-off and delivery (names redacted)" },
+      ],
+    },
   ] },
 ];
