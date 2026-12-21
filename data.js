@@ -97,11 +97,41 @@ const PROJECTS = [
     id: "hubspot-implementation",
     status: "complete", // "complete" or "in-progress" – shown with a status circle on the card
     title: "HubSpot CRM Implementation",
-    period: "Sep 2024 – Feb 2025",
+    period: "Oct 2024 – Apr 2025",
     role: "Project Manager",
     summary:
-      "Led the end-to-end implementation of HubSpot CRM at OutsideClinic – building live assets, dynamic customer journeys and sales pipelines from scratch, while keeping stakeholders from employee level through to SLT and suppliers informed throughout. Delivered on time, with staff training built in to ensure a smooth handover into day-to-day use.",
+      "Led the end-to-end implementation of HubSpot CRM at OutsideClinic – starting by mapping our customer journey and the emails at each stage of retention, then building live assets, dynamic customer journeys and sales pipelines from scratch. Rigorously tested every integration and journey before go-live on 28 April 2025, kept stakeholders from employee level through to SLT and suppliers informed throughout, and built in staff training for a smooth handover.",
     tags: ["CRM Implementation", "Lifecycle Automation", "Stakeholder Management"],
+    // Headline outcomes, shown on the card. Anything in [square brackets] is a
+    // placeholder and stays hidden – swap it for a real figure (rough is fine,
+    // e.g. "~30% more webform conversions") and the Results box appears.
+    results: ["[Place result here]"],
+    link: "",
+  },
+  {
+    id: "rebook-journey",
+    status: "complete", // "complete" or "in-progress" – shown with a status circle on the card
+    title: "Optics Rebook Journey",
+    period: "May 2025",
+    role: "Co-Lead",
+    summary:
+      "With our Process Improvement Manager, designed, built and launched an automated rebook journey in Intilery for optics customers who had already had an appointment – reminders, information and guides, researched to understand what encourages customers back to our service – to raise rebook rates, bookings and customer lifetime value.",
+    tags: ["Retention", "Lifecycle Automation", "Process Improvement"],
+    // Headline outcomes, shown on the card. Anything in [square brackets] is a
+    // placeholder and stays hidden – swap it for a real figure (rough is fine,
+    // e.g. "~30% more webform conversions") and the Results box appears.
+    results: ["Rebooks up 50% month-on-month"],
+    link: "",
+  },
+  {
+    id: "brand-refresh",
+    status: "complete", // "complete" or "in-progress" – shown with a status circle on the card
+    title: "Brand Refresh",
+    period: "Aug 2025 – Nov 2026",
+    role: "Client-Side Lead",
+    summary:
+      "Took part in the agency pitches to reposition OutsideClinic's brand – its image, story and design – then became the main point of contact with the chosen agency, StudioCertain, identifying areas for improvement in light of the market and customer preferences. Managed sign-off across internal stakeholders on assets and copy, held the line on deadlines, and launched the new brand alongside our new website on 11 November 2026.",
+    tags: ["Brand Identity", "Agency Management", "Stakeholder Alignment"],
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
     // e.g. "~30% more webform conversions") and the Results box appears.
@@ -112,10 +142,10 @@ const PROJECTS = [
     id: "webform-relaunch",
     status: "complete", // "complete" or "in-progress" – shown with a status circle on the card
     title: "Webform Relaunch",
-    period: "Dec 2025 – Feb 2026",
+    period: "Nov 2025 – Feb 2026",
     role: "Project Lead",
     summary:
-      "Led the redesign and relaunch of the company webform, working alongside an external agency and internal IT to rebuild it from the ground up. Used market-relevant insight and data to inform the new design before implementing it live on the website.",
+      "Our webform sat between a booking form and an enquiry form, so the journey wasn't clearly defined – causing funnel leakage and customer drop-outs. Led its redesign and relaunch with our developers at BuiltByBuffalo and our internal IT team, streamlining the form to one clear purpose and removing friction, using market-relevant insight and data to shape the new design before it went live.",
     tags: ["UX & Conversion", "Landing Pages", "Agency Management"],
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
@@ -127,10 +157,10 @@ const PROJECTS = [
     id: "website-revamp",
     status: "complete", // "complete" or "in-progress" – shown with a status circle on the card
     title: "Website Revamp",
-    period: "2026 – Nov 2026",
+    period: "Apr – Nov 2026",
     role: "Project Lead",
     summary:
-      "Led OutsideClinic's full website rebuild alongside a partner design agency – creating and proofing concepts and content, aligning internal stakeholders to secure approvals, and setting and enforcing the delivery timeline through to launch in November 2026.",
+      "Project owner for OutsideClinic's new website and CRO project. Ran the agency pitches, agreed the roadmap and sitemap with the winning agency at a discovery day, then worked through UX, e-commerce and CMS workshops and design and copy reviews – aligning internal stakeholders and holding the timeline. Launched on 11 November 2026 alongside the new brand: ran final checks, released the launch comms, fixed teething issues on the day, and reported on the new site's performance to our agency partners.",
     tags: ["Website Design", "Agency Management", "Stakeholder Alignment"],
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
@@ -139,14 +169,14 @@ const PROJECTS = [
     link: "",
   },
   {
-    id: "brand-refresh",
+    id: "print-supplier-transition",
     status: "complete", // "complete" or "in-progress" – shown with a status circle on the card
-    title: "Brand Refresh",
-    period: "Mar 2026 – Oct 2026",
-    role: "Co-Lead (Client-Side)",
+    title: "Print Supplier Transition",
+    period: "Sep 2026",
+    role: "Project Lead",
     summary:
-      "Co-led the client side of a full brand identity relaunch for OutsideClinic alongside an external design agency partner. Managed sign-off across internal stakeholders on assets and copy, flagged and requested changes where needed, and held the line on deadlines once designs were locked.",
-    tags: ["Brand Identity", "Agency Management", "Stakeholder Alignment"],
+      "As part of a business-wide drive for supplier savings, led the move to a new print supplier for our acquisition mailings – heading meetings and rounds of negotiation, creating key documents and payment plans, and helping select MBA as our new partner. Then ran the transition project with MBA's team: documenting the process and transition plan and setting up secure SFTP data transfer, data proofing and mapping.",
+    tags: ["Supplier Negotiation", "Direct Mail", "Data Security"],
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
     // e.g. "~30% more webform conversions") and the Results box appears.
