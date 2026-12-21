@@ -135,7 +135,7 @@ const PROJECTS = [
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
     // e.g. "~30% more webform conversions") and the Results box appears.
-    results: ["[Place result here]"],
+    results: ["Direct Mail creative in the new brand style achieved our highest response rate of H2 FY26", "Website acquisition up 4.7% year on year with the new brand and website"],
     link: "",
   },
   {
@@ -165,7 +165,7 @@ const PROJECTS = [
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
     // e.g. "~30% more webform conversions") and the Results box appears.
-    results: ["[Place result here]"],
+    results: ["Form completion rate up 44% month on month after launch", "Sessions ending in a web completion up 38%", "Bounce rate down 15%", "Active users up 7.6% year on year"],
     link: "",
   },
   {
