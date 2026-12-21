@@ -150,7 +150,7 @@ const PROJECTS = [
     // Headline outcomes, shown on the card. Anything in [square brackets] is a
     // placeholder and stays hidden – swap it for a real figure (rough is fine,
     // e.g. "~30% more webform conversions") and the Results box appears.
-    results: ["[Place result here]"],
+    results: ["First-step completion rate almost doubled", "Overall form completion up 5%", "Completion from paid search traffic up 17%", "Completion on mobile up 8%"],
     link: "",
   },
   {

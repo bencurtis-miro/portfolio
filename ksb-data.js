@@ -210,7 +210,14 @@ const KSBS = [
         { src: "evidence/s10-governance-email.jpg", caption: "Governance email confirming my August Direct Mail order and the move of spend into PAM (names redacted)" },
       ],
     },
-    { source: "Campaign budgeting, OutsideClinic", date: "Dec 2024", text: "I helped budget campaign spend using data from previous campaigns, setting out clear KPIs and the expenses to track against them." },
+    {
+      project: "webform-relaunch",
+      date: "Nov 2025 – Feb 2026",
+      text: "After our webform relaunch, I gathered the early results with our paid media agency. First-step completion almost doubled and overall completion rose, with the biggest gains from paid search and mobile users – but completion fell for some warmer, non-paid traffic and on desktop. Because email, referral and offline traffic were still small samples, we treated those dips with caution and agreed to keep monitoring before drawing conclusions.",
+      images: [
+        { src: "evidence/s10-webform-results-email.jpg", caption: "Paid media agency's early results for the relaunched webform, by traffic source and device (names and agency redacted)" },
+      ],
+    },
   ] },
   { code: "S11", category: "skill", title: "Engage via email & social", description: "Engage communities through Email Marketing and Social Media to stimulate and encourage communication through positive discussion and engagement.", status: "complete", evidence: [
     {
@@ -468,7 +475,14 @@ const KSBS = [
     { source: "Social media, OutsideClinic", date: "Jun 2025", text: "When I took on social media, I designed our posts in Adobe Express and planned them in a ClickUp content calendar." },
   ] },
   { code: "K12", category: "knowledge", title: "User experience", description: "The user experience, and how to maximise engagement.", status: "complete", evidence: [
-    { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "Our webform's unclear purpose – part booking, part enquiry – caused funnel leakage and drop-outs. I led its redesign with our web development agency to streamline the form and reduce friction, using insight and data to shape the new design." },
+    {
+      project: "webform-relaunch",
+      date: "Nov 2025 – Feb 2026",
+      text: "Our webform's unclear purpose – part booking, part enquiry – caused funnel leakage and drop-outs. I led its redesign with our web development agency to streamline the form and reduce friction, using insight and data to shape the new design. Early results showed first-step completion almost doubling, with completion from paid search and on mobile both improving.",
+      images: [
+        { src: "evidence/s10-webform-results-email.jpg", caption: "Paid media agency's early results for the relaunched webform, by traffic source and device (names and agency redacted)" },
+      ],
+    },
     {
       project: "website-revamp",
       date: "Apr – Nov 2026",
