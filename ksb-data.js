@@ -347,7 +347,7 @@ const KSBS = [
     },
     { source: "Social media handover, OutsideClinic", date: "Aug 2025", text: "When a new colleague took over social media, I trained her on our brand guidelines and our platform-specific tone of voice, so the brand stayed consistent across channels." },
   ] },
-  { code: "K4", category: "knowledge", title: "Professional bodies & emerging trends", description: "Professional bodies and their insights into emerging technologies, trends and themes within the digital marketing environment.", status: "complete", evidence: [
+  { code: "K4", category: "knowledge", title: "Professional bodies & emerging trends", description: "Professional bodies and their insights into emerging technologies, trends and themes within the digital marketing environment.", status: "in-progress", evidence: [
     {
       source: "The Marketing Meetup webinar",
       date: "Feb 2025",
