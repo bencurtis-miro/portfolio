@@ -320,6 +320,10 @@ main{ padding-top: var(--topbar-h); }
   display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   gap: clamp(32px, 6vw, 96px); align-items: start;
 }
+.about-layout.is-copy-only{ grid-template-columns: minmax(0, 1fr); }
+.about-layout.is-copy-only .about-copy{ grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); }
+.about-layout.is-copy-only .about-block{ border-bottom: 0; padding-bottom: 0; border-top: 1px solid var(--line-strong); padding-top: 18px; }
+@media (max-width: 900px){ .about-layout.is-copy-only .about-copy{ grid-template-columns: 1fr; } }
 /* Quote card: personal line, words light up as it scrolls into view */
 .about-quote{
   position: sticky; top: calc(var(--topbar-h) + 28px);
