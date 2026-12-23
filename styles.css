@@ -326,10 +326,11 @@ main{ padding-top: var(--topbar-h); }
 .sw{ color: rgba(34,57,45,0.2); transition: color .4s ease; }
 .sw.is-lit{ color: var(--pine); }
 
-.about-copy{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 5vw, 72px); }
+.about-copy{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); }
+@media (max-width: 1100px) and (min-width: 901px){ .about-copy{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .about-block{ border-top: 2px solid var(--pine); padding-top: 18px; }
 .about-block-heading{ font-size: var(--step-2); margin-bottom: 10px; }
-.about-block-text{ font-size: 17px; line-height: 1.65; max-width: 62ch; }
+.about-block-text{ font-size: 17px; line-height: 1.65; max-width: 62ch; text-wrap: pretty; }
 
 .about-interests{ margin-top: clamp(40px, 6vw, 72px); }
 .about-interests-title{ font-size: var(--step-2); margin-bottom: 16px; }
