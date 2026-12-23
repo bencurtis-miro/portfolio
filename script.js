@@ -129,7 +129,7 @@
   const signEl = $("#aboutSign");
   if (ABOUT.signature && ABOUT.statement) signEl.textContent = `\u2014 ${ABOUT.signature}`;
   else signEl.remove();
-  if (!ABOUT.statement) $(".about-quote").remove();
+  if (!ABOUT.statement) { $(".about-quote").remove(); $(".about-layout").classList.add("is-copy-only"); }
 
   const aboutCopy = $("#aboutCopy");
   (ABOUT.paragraphs || []).forEach((p, i) => {

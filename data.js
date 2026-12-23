@@ -69,7 +69,7 @@ const HERO_STATS = [
    ------------------------------------------------------------ */
 
 const ABOUT = {
-  statement: "Take every opportunity, and enjoy the climb.",
+  statement: "", // your personal line – leave empty to hide the quote card
   signature: "Ben", // shown under the statement; leave empty to hide
   paragraphs: [
     {
