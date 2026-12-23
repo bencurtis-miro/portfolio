@@ -164,7 +164,14 @@ const KSBS = [
       ],
     },
     { source: "Google Ads, OutsideClinic", date: "Nov 2024", text: "I reviewed the keywords we were bidding on in Google Ads and removed those that consistently delivered poor click-through and conversion rates, so we stopped paying for low-quality leads." },
-    { source: "Direct Mail creative refresh, OutsideClinic", date: "Mar 2026", text: "When Direct Mail performance dropped, I identified creative fatigue as a likely cause and proposed a quarterly creative calendar, then worked with an external agency on new creative for our May 2026 mailing." },
+    {
+      source: "Direct Mail creative refresh, OutsideClinic",
+      date: "Mar 2026",
+      text: "When Direct Mail performance dropped, I identified creative fatigue as a likely cause and proposed a quarterly creative calendar, then worked with an external agency on new creative for our May 2026 mailing.",
+      images: [
+        { src: "evidence/s10-creative-test-results.jpg", caption: "Direct Mail creative test from my tracker: new 'Y' creative against our control (figures blurred)" },
+      ],
+    },
   ] },
   { code: "S8", category: "skill", title: "Apply e-commerce strategy", description: "Manage interfaces and the supply network of the organisation and customer by applying the appropriate E-commerce strategies and models available and whenever appropriate taking global engagements into account.", status: "complete", evidence: [
     {
@@ -187,7 +194,14 @@ const KSBS = [
     { source: "Hearing aid manufacturer partnership, OutsideClinic", date: "May – Aug 2026", text: "I chaired meetings with one of our hearing aid manufacturers, agreeing a calendar of upcoming projects and the marketing activity we'd run to support their goals, and later took their introduction call on a new hearing aid range as OutsideClinic's marketing lead." },
   ] },
   { code: "S9", category: "skill", title: "Apply the marketing mix", description: "Apply a marketing mix / digital marketing mix to meet customer expectations.", status: "complete", evidence: [
-    { source: "2026 acquisition planning, OutsideClinic", date: "Dec 2025", text: "After a weak December, I worked with our data and print suppliers to plan our 2026 acquisition mix – testing new channels like door drops and national programmatic alongside proven ones like email and Direct Mail." },
+    {
+      source: "2026 acquisition planning, OutsideClinic",
+      date: "Dec 2025",
+      text: "After a weak December, I worked with our data and print suppliers to plan our 2026 acquisition mix – testing new channels like door drops and national programmatic alongside proven ones like email and Direct Mail.",
+      images: [
+        { src: "evidence/s9-channel-plan-may.jpg", caption: "Monthly channel plan from my tracker: campaign type, objective and target per channel (figures blurred)" },
+      ],
+    },
     { source: "Frame range launch, OutsideClinic", date: "Jul – Aug 2025", text: "For our new frame range launch, I helped deliver a joined-up mix: a scheduled email series, new website pages, updated social content and retention journey, and PR outreach to local editorials." },
     {
       source: "Hearing centre promotion, OutsideClinic",
@@ -200,8 +214,24 @@ const KSBS = [
     { source: "Digital Marketing Executive, OutsideClinic", date: "Sep 2024 – present", text: "I oversee a multi-channel acquisition mix across Direct Mail, Paid Social, PPC, SEO and CRM, balancing the channels to reach customers in the right place." },
   ] },
   { code: "S10", category: "skill", title: "Analyse campaign performance", description: "Accurately observe, record and draw conclusions from all types statistical analysis of campaign performance, recognising inherent uncertainties and limitations with financial and budgetary requirements to demonstrate Return on Investment (ROI).", status: "complete", evidence: [
-    { source: "Direct Mail creative refresh, OutsideClinic", date: "Mar 2026", text: "From November 2025, Direct Mail – our main source of leads – dropped noticeably in performance. The exact cause was hard to pin down from the data, so I weighed up the likely explanations, identified creative fatigue as the most probable, and proposed a quarterly creative calendar to test it." },
-    { source: "Performance reporting, OutsideClinic", date: "Feb – Oct 2026", text: "I report daily, weekly and monthly performance for every acquisition channel, and built an Excel reporting deck so internal teams and our agencies can review the data at any time." },
+    {
+      source: "Direct Mail creative refresh, OutsideClinic",
+      date: "Mar 2026",
+      text: "From November 2025, Direct Mail – our main source of leads – dropped noticeably in performance. The exact cause was hard to pin down from the data, so I weighed up the likely explanations, identified creative fatigue as the most probable, and proposed a quarterly creative calendar to test it. Our February test supported this: a new creative delivered a weighted average order value 46% higher than our long-running control, and outperformed it in every audience variant.",
+      images: [
+        { src: "evidence/s10-creative-test-results.jpg", caption: "Direct Mail creative test from my tracker: new 'Y' creative against our control (figures blurred)" },
+      ],
+    },
+    {
+      source: "Acquisition tracker, OutsideClinic",
+      date: "Jan 2026 – present",
+      text: "At the start of 2026, I built an acquisition tracker that records leads and spend for every channel by week and month, each month's channel plan and objectives, and the results of our creative tests. I keep it updated daily, weekly and monthly, so internal teams and our agencies can review performance at any time.",
+      images: [
+        { src: "evidence/s10-acquisition-tracker.jpg", caption: "My acquisition tracker: leads and spend by channel, week and month (figures blurred)" },
+        { src: "evidence/s9-channel-plan-may.jpg", caption: "Monthly channel plan from my tracker: campaign type, objective and target per channel (figures blurred)" },
+        { src: "evidence/s10-creative-test-results.jpg", caption: "Direct Mail creative test from my tracker: new 'Y' creative against our control (figures blurred)" },
+      ],
+    },
     {
       source: "Marketing governance, OutsideClinic",
       date: "Jul 2026",
@@ -644,7 +674,14 @@ const KSBS = [
     { source: "Process improvement pilot, OutsideClinic", date: "Jun 2026", text: "I volunteered for a process improvement pilot run by a colleague, learning the theory and practical skills of process improvement and how they apply at OutsideClinic." },
   ] },
   { code: "B7", category: "behaviour", title: "Structured problem solving", description: "Logical thinking and a creative approach to problem solving to systematically analyse and apply structured techniques to complex systems and situations.", status: "complete", evidence: [
-    { source: "Direct Mail creative refresh, OutsideClinic", date: "Mar 2026", text: "When Direct Mail – our main lead source – dropped in performance from November 2025, I worked through the possible causes and identified creative fatigue, as our creative had barely changed in two years. I proposed a quarterly creative calendar, which was agreed, and worked with an external agency on new creative for our May mailing." },
+    {
+      source: "Direct Mail creative refresh, OutsideClinic",
+      date: "Mar 2026",
+      text: "When Direct Mail – our main lead source – dropped in performance from November 2025, I worked through the possible causes and identified creative fatigue, as our creative had barely changed in two years. I proposed a quarterly creative calendar, which was agreed, and worked with an external agency on new creative for our May mailing. Our February test supported this: a new creative delivered a weighted average order value 46% higher than our long-running control, and outperformed it in every audience variant.",
+      images: [
+        { src: "evidence/s10-creative-test-results.jpg", caption: "Direct Mail creative test from my tracker: new 'Y' creative against our control (figures blurred)" },
+      ],
+    },
     { source: "Audiology commercial journey project, OutsideClinic", date: "May – Jun 2026", text: "On the Audiology commercial journey project, I helped apply Lean and Kaizen techniques to map the journey and build workflows, then created email templates for the Audio Sales team and automated journeys for when customers miss our calls." },
     { project: "webform-relaunch", date: "Nov 2025 – Feb 2026", text: "I traced customer drop-outs on our webform to its unclear purpose – part booking, part enquiry – and fixed it by giving the form one clear direction and removing friction." },
     {
