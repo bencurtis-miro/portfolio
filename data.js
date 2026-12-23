@@ -57,9 +57,9 @@ const HERO_STATS = [
 /* ------------------------------------------------------------
    ABOUT / INTRODUCTION
    ------------------------------------------------------------
-   `statement`: the large opening line. Its words light up one by
-   one as a visitor scrolls past it, so keep it to one sentence.
-   It's your own line, so there's no attribution under it.
+   `statement`: your personal line, shown in the quote card. Its
+   words light up one by one as a visitor scrolls past it, so keep
+   it to one short sentence. `signature` sits underneath it.
 
    `paragraphs`: short blocks shown side by side on desktop.
    Keep them specific and in your own voice – they should agree
@@ -69,20 +69,20 @@ const HERO_STATS = [
    ------------------------------------------------------------ */
 
 const ABOUT = {
-  statement:
-    "Understand people first, then let the data show you what works.",
+  statement: "Take every opportunity, and enjoy the climb.",
+  signature: "Ben", // shown under the statement; leave empty to hide
   paragraphs: [
     {
-      heading: "Who I am",
-      text: "I'm Ben, a Digital Marketing Executive at OutsideClinic, a home eye and hearing care provider. I run day-to-day acquisition across Direct Mail, PPC, Paid Social, email and partially addressed mail, and I've led projects from our HubSpot CRM rollout to our new website and brand launch. I'm in the final year of a BA (Hons) Digital Marketing degree apprenticeship, and I co‑founded Mirõ MKT, a brand and data marketing agency in its early days.",
+      heading: "What I do",
+      text: "I'm a Digital Marketing Executive who works across the whole customer journey – from the first moment someone hears about us to the day they come back. I'm in the final year of a Digital Marketing degree apprenticeship, and co\u2011founder of Mirõ MKT.",
     },
     {
       heading: "Why marketing",
-      text: "I studied Business and Psychology at A‑Level and got hooked on where the two meet. Understanding how people think and make decisions is what makes the commercial side of marketing click for me – and it still shapes how I approach every campaign, from the message on a door drop to the friction in a webform.",
+      text: "Because every decision is a little bit human. Marketing sits where psychology meets business – understanding why people choose what they choose, then earning that choice honestly. That puzzle has kept me hooked since A\u2011Level.",
     },
     {
-      heading: "How I work",
-      text: "I like to test before I commit and to measure everything after. Most of my work starts with a question – why did Direct Mail drop off, why were customers leaving our webform – and ends with a change we can track. I'm at my best working between teams: agencies, directors, IT and our contact centre.",
+      heading: "Who I am",
+      text: "Someone who says yes to opportunities and enjoys the work it takes to make the most of them. I'm happiest around people, learning something new, and I'm competitive enough to want to get better every time. Away from work, you'll find me on a football pitch, on a climbing wall or under a barbell.",
     },
   ],
   interests: [],

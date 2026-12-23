@@ -124,16 +124,19 @@
       window.addEventListener("resize", queue);
       update();
     }
-  } else {
-    statementEl.remove();
   }
 
+  const signEl = $("#aboutSign");
+  if (ABOUT.signature && ABOUT.statement) signEl.textContent = `\u2014 ${ABOUT.signature}`;
+  else signEl.remove();
+  if (!ABOUT.statement) $(".about-quote").remove();
+
   const aboutCopy = $("#aboutCopy");
-  (ABOUT.paragraphs || []).forEach(p => {
+  (ABOUT.paragraphs || []).forEach((p, i) => {
     const block = document.createElement("div");
     block.className = "about-block";
     block.innerHTML = `
-      <h3 class="about-block-heading">${p.heading}</h3>
+      <h3 class="about-block-heading"><span class="about-block-num">${String(i + 1).padStart(2, "0")}</span>${p.heading}</h3>
       <p class="about-block-text">${p.text}</p>
     `;
     aboutCopy.appendChild(block);

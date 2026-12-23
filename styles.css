@@ -316,21 +316,40 @@ main{ padding-top: var(--topbar-h); }
 
 /* ---------- Introduction ---------- */
 /* Opening statement: words light up one by one as it scrolls into view */
+.about-layout{
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(32px, 6vw, 96px); align-items: start;
+}
+/* Quote card: personal line, words light up as it scrolls into view */
+.about-quote{
+  position: sticky; top: calc(var(--topbar-h) + 28px);
+  margin: 0; background: var(--sand-card); border-radius: 18px;
+  padding: clamp(28px, 4vw, 48px);
+  box-shadow: inset 6px 0 0 var(--ochre);
+}
+.about-quote-mark{
+  display: block; font-size: clamp(4.5rem, 8vw, 6.5rem); line-height: .7;
+  font-weight: 800; color: var(--ochre); margin-bottom: 6px;
+}
 .about-statement{
-  font-size: clamp(2rem, 4.6vw, 3.75rem);
+  margin: 0;
+  font-size: clamp(1.9rem, 3.3vw, 2.75rem);
   font-weight: 800; font-variation-settings: 'wdth' 78;
-  line-height: 1.08; letter-spacing: -0.01em;
-  max-width: 28ch;
-  margin-bottom: clamp(48px, 7vw, 88px);
+  line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance;
 }
 .sw{ color: rgba(34,57,45,0.2); transition: color .4s ease; }
 .sw.is-lit{ color: var(--pine); }
+.about-sign{ margin-top: 22px; font-size: var(--step-1); font-weight: 600; color: var(--moss); font-style: italic; }
 
-.about-copy{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); }
-@media (max-width: 1100px) and (min-width: 901px){ .about-copy{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.about-block{ border-top: 2px solid var(--pine); padding-top: 18px; }
-.about-block-heading{ font-size: var(--step-2); margin-bottom: 10px; }
-.about-block-text{ font-size: 17px; line-height: 1.65; max-width: 62ch; text-wrap: pretty; }
+.about-copy{ display: grid; gap: clamp(26px, 3.2vw, 40px); }
+.about-block{ padding-bottom: clamp(26px, 3.2vw, 40px); border-bottom: 1px solid var(--line); }
+.about-block:last-child{ border-bottom: 0; padding-bottom: 0; }
+.about-block-heading{
+  display: flex; align-items: baseline; gap: 12px;
+  font-size: var(--step-2); margin-bottom: 10px;
+}
+.about-block-num{ font-size: 13px; font-weight: 700; letter-spacing: .12em; color: var(--lake); }
+.about-block-text{ font-size: 18px; line-height: 1.65; max-width: 58ch; text-wrap: pretty; }
 
 .about-interests{ margin-top: clamp(40px, 6vw, 72px); }
 .about-interests-title{ font-size: var(--step-2); margin-bottom: 16px; }
@@ -355,7 +374,8 @@ main{ padding-top: var(--topbar-h); }
 .interest-tiles.is-in .interest-tile{ animation: tile-in .5s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i) * 70ms); }
 
 @media (max-width: 900px){
-  .about-copy{ grid-template-columns: 1fr; }
+  .about-layout{ grid-template-columns: 1fr; }
+  .about-quote{ position: static; }
   .interest-tiles{ grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
 }
 

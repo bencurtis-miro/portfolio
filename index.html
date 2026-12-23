@@ -24,9 +24,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..800;1,62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261223b">
+<link rel="stylesheet" href="styles.css?v=20261223c">
 <!-- KSB evidence (University) – remove this line when retiring the section -->
-<link rel="stylesheet" href="ksb.css?v=20261223b">
+<link rel="stylesheet" href="ksb.css?v=20261223c">
 </head>
 <body>
 
@@ -72,8 +72,14 @@
       <header class="section-head">
         <h2>Introduction</h2>
       </header>
-      <p class="about-statement" id="aboutStatement"></p>
-      <div class="about-copy" id="aboutCopy"></div>
+      <div class="about-layout">
+        <figure class="about-quote">
+          <span class="about-quote-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote class="about-statement" id="aboutStatement"></blockquote>
+          <figcaption class="about-sign" id="aboutSign"></figcaption>
+        </figure>
+        <div class="about-copy" id="aboutCopy"></div>
+      </div>
       <div class="about-interests" id="aboutInterests">
         <h3 class="about-interests-title">Outside of work</h3>
         <ul class="interest-tiles" id="interestTiles"></ul>
@@ -204,11 +210,11 @@
 </div>
 
 <!-- ?v= forces browsers to fetch fresh files after each update; change it whenever the files change -->
-<script src="data.js?v=20261223b"></script>
+<script src="data.js?v=20261223c"></script>
 <!-- KSB evidence (University) – remove these two lines when retiring the section -->
-<script src="ksb-data.js?v=20261223b"></script>
-<script src="script.js?v=20261223b"></script>
-<script src="ksb.js?v=20261223b"></script>
-<script src="contours.js?v=20261223b"></script>
+<script src="ksb-data.js?v=20261223c"></script>
+<script src="script.js?v=20261223c"></script>
+<script src="ksb.js?v=20261223c"></script>
+<script src="contours.js?v=20261223c"></script>
 </body>
 </html>
