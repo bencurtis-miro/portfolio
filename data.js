@@ -57,32 +57,35 @@ const HERO_STATS = [
 /* ------------------------------------------------------------
    ABOUT / INTRODUCTION
    ------------------------------------------------------------
-   First-draft copy, grounded in what's on your CV – but this is
-   the one section on the site that should sound like you, not
-   like a template. Treat every paragraph below as a starting
-   point to rewrite in your own words, not final copy.
-
-   The site deliberately has no profile photo.
-
    `statement`: the large opening line. Its words light up one by
-   one as a visitor scrolls past it, so keep it to one or two
-   sentences. `interests`: shown as tiles under "Outside of work".
+   one as a visitor scrolls past it, so keep it to one sentence.
+   It's your own line, so there's no attribution under it.
+
+   `paragraphs`: short blocks shown side by side on desktop.
+   Keep them specific and in your own voice – they should agree
+   with the projects and evidence further down the page.
+
+   `interests`: leave empty to hide the "Outside of work" tiles.
    ------------------------------------------------------------ */
 
 const ABOUT = {
   statement:
-    "The more I understood how a brain is actually wired, the more I could see how to apply business knowledge properly.",
+    "Understand people first, then let the data show you what works.",
   paragraphs: [
     {
       heading: "Who I am",
-      text: "I'm Ben – co-founder of Mirõ MKT, a brand and data marketing agency, and a Digital Marketing Executive at OutsideClinic. I've been in the industry for three-plus years now and I'm nearing the end of an undergraduate degree in Digital Marketing. Along the way I've been fortunate to work across most corners of the discipline – direct acquisition, paid media, organic content, project management and account management.",
+      text: "I'm Ben, a Digital Marketing Executive at OutsideClinic, a home eye and hearing care provider. I run day-to-day acquisition across Direct Mail, PPC, Paid Social, email and partially addressed mail, and I've led projects from our HubSpot CRM rollout to our new website and brand launch. I'm in the final year of a BA (Hons) Digital Marketing degree apprenticeship, and I co‑founded Mirõ MKT, a brand and data marketing agency in its early days.",
     },
     {
       heading: "Why marketing",
-      text: "Marketing was never really in question for me. I studied Business and Psychology at A-Level and got hooked on the overlap between the two – the more I understood how a brain is actually wired, the more I could see how to apply that business knowledge properly.",
+      text: "I studied Business and Psychology at A‑Level and got hooked on where the two meet. Understanding how people think and make decisions is what makes the commercial side of marketing click for me – and it still shapes how I approach every campaign, from the message on a door drop to the friction in a webform.",
+    },
+    {
+      heading: "How I work",
+      text: "I like to test before I commit and to measure everything after. Most of my work starts with a question – why did Direct Mail drop off, why were customers leaving our webform – and ends with a change we can track. I'm at my best working between teams: agencies, directors, IT and our contact centre.",
     },
   ],
-  interests: ["Football", "Bouldering", "Powerlifting", "Film", "Music"],
+  interests: [],
 };
 
 /* ------------------------------------------------------------
